@@ -80,15 +80,15 @@
     "coach": "Andoni Iraola",
     "record": {
       "position": 4,
-      "played": 11,
+      "played": 12,
       "wins": 6,
-      "draws": 3,
+      "draws": 4,
       "losses": 2,
-      "goalsFor": 18,
-      "goalsAgainst": 10,
+      "goalsFor": 19,
+      "goalsAgainst": 11,
       "goalDiff": 8,
-      "points": 21,
-      "winRate": 54.5
+      "points": 22,
+      "winRate": 50
     }
   },
   {
@@ -161,29 +161,6 @@
     }
   },
   {
-    "id": 61,
-    "name": "Chelsea FC",
-    "shortName": "Chelsea",
-    "tla": "CHE",
-    "crest": "https://crests.football-data.org/61.png",
-    "clubColors": "Royal Blue / White",
-    "venue": "Stamford Bridge",
-    "founded": 1905,
-    "coach": "Xabi Alonso",
-    "record": {
-      "position": 8,
-      "played": 12,
-      "wins": 5,
-      "draws": 1,
-      "losses": 6,
-      "goalsFor": 22,
-      "goalsAgainst": 23,
-      "goalDiff": -1,
-      "points": 16,
-      "winRate": 41.7
-    }
-  },
-  {
     "id": 62,
     "name": "Everton FC",
     "shortName": "Everton",
@@ -194,16 +171,39 @@
     "founded": 1878,
     "coach": "David Moyes",
     "record": {
-      "position": 9,
-      "played": 11,
+      "position": 8,
+      "played": 12,
       "wins": 4,
-      "draws": 4,
+      "draws": 5,
       "losses": 3,
-      "goalsFor": 12,
-      "goalsAgainst": 14,
+      "goalsFor": 13,
+      "goalsAgainst": 15,
       "goalDiff": -2,
+      "points": 17,
+      "winRate": 33.3
+    }
+  },
+  {
+    "id": 61,
+    "name": "Chelsea FC",
+    "shortName": "Chelsea",
+    "tla": "CHE",
+    "crest": "https://crests.football-data.org/61.png",
+    "clubColors": "Royal Blue / White",
+    "venue": "Stamford Bridge",
+    "founded": 1905,
+    "coach": "Xabi Alonso",
+    "record": {
+      "position": 9,
+      "played": 12,
+      "wins": 5,
+      "draws": 1,
+      "losses": 6,
+      "goalsFor": 22,
+      "goalsAgainst": 23,
+      "goalDiff": -1,
       "points": 16,
-      "winRate": 36.4
+      "winRate": 41.7
     }
   },
   {
