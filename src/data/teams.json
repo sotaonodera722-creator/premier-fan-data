@@ -11,38 +11,15 @@
     "coach": "Mikel Arteta",
     "record": {
       "position": 1,
-      "played": 11,
+      "played": 12,
       "wins": 9,
-      "draws": 1,
+      "draws": 2,
       "losses": 1,
-      "goalsFor": 17,
-      "goalsAgainst": 7,
-      "goalDiff": 10,
-      "points": 28,
-      "winRate": 81.8
-    }
-  },
-  {
-    "id": 397,
-    "name": "Brighton & Hove Albion FC",
-    "shortName": "Brighton Hove",
-    "tla": "BHA",
-    "crest": "https://crests.football-data.org/397.png",
-    "clubColors": "Blue / White",
-    "venue": "The American Express Community Stadium",
-    "founded": 1898,
-    "coach": "Fabian Hürzeler",
-    "record": {
-      "position": 2,
-      "played": 11,
-      "wins": 7,
-      "draws": 1,
-      "losses": 3,
-      "goalsFor": 26,
+      "goalsFor": 19,
       "goalsAgainst": 9,
-      "goalDiff": 17,
-      "points": 22,
-      "winRate": 63.6
+      "goalDiff": 10,
+      "points": 29,
+      "winRate": 75
     }
   },
   {
@@ -56,16 +33,39 @@
     "founded": 1880,
     "coach": "Enzo Maresca",
     "record": {
+      "position": 2,
+      "played": 12,
+      "wins": 7,
+      "draws": 2,
+      "losses": 3,
+      "goalsFor": 24,
+      "goalsAgainst": 16,
+      "goalDiff": 8,
+      "points": 23,
+      "winRate": 58.3
+    }
+  },
+  {
+    "id": 397,
+    "name": "Brighton & Hove Albion FC",
+    "shortName": "Brighton Hove",
+    "tla": "BHA",
+    "crest": "https://crests.football-data.org/397.png",
+    "clubColors": "Blue / White",
+    "venue": "The American Express Community Stadium",
+    "founded": 1898,
+    "coach": "Fabian Hürzeler",
+    "record": {
       "position": 3,
-      "played": 11,
+      "played": 12,
       "wins": 7,
       "draws": 1,
-      "losses": 3,
-      "goalsFor": 22,
-      "goalsAgainst": 14,
-      "goalDiff": 8,
+      "losses": 4,
+      "goalsFor": 26,
+      "goalsAgainst": 10,
+      "goalDiff": 16,
       "points": 22,
-      "winRate": 63.6
+      "winRate": 58.3
     }
   },
   {
@@ -92,6 +92,29 @@
     }
   },
   {
+    "id": 1044,
+    "name": "AFC Bournemouth",
+    "shortName": "Bournemouth",
+    "tla": "BOU",
+    "crest": "https://crests.football-data.org/bournemouth.png",
+    "clubColors": "Red / Black",
+    "venue": "Vitality Stadium",
+    "founded": 1890,
+    "coach": "Marco Rose",
+    "record": {
+      "position": 5,
+      "played": 12,
+      "wins": 6,
+      "draws": 3,
+      "losses": 3,
+      "goalsFor": 20,
+      "goalsAgainst": 15,
+      "goalDiff": 5,
+      "points": 21,
+      "winRate": 50
+    }
+  },
+  {
     "id": 402,
     "name": "Brentford FC",
     "shortName": "Brentford",
@@ -102,7 +125,7 @@
     "founded": 1889,
     "coach": "Keith Andrews",
     "record": {
-      "position": 5,
+      "position": 6,
       "played": 12,
       "wins": 5,
       "draws": 5,
@@ -125,7 +148,7 @@
     "founded": 1904,
     "coach": "Daniel Farke",
     "record": {
-      "position": 6,
+      "position": 7,
       "played": 12,
       "wins": 5,
       "draws": 5,
@@ -138,26 +161,49 @@
     }
   },
   {
-    "id": 1044,
-    "name": "AFC Bournemouth",
-    "shortName": "Bournemouth",
-    "tla": "BOU",
-    "crest": "https://crests.football-data.org/bournemouth.png",
-    "clubColors": "Red / Black",
-    "venue": "Vitality Stadium",
-    "founded": 1890,
-    "coach": "Marco Rose",
+    "id": 73,
+    "name": "Tottenham Hotspur FC",
+    "shortName": "Tottenham",
+    "tla": "TOT",
+    "crest": "https://crests.football-data.org/73.png",
+    "clubColors": "Navy Blue / White",
+    "venue": "Tottenham Hotspur Stadium",
+    "founded": 1882,
+    "coach": "Roberto De Zerbi",
     "record": {
-      "position": 7,
-      "played": 11,
+      "position": 8,
+      "played": 12,
       "wins": 5,
       "draws": 3,
-      "losses": 3,
-      "goalsFor": 18,
-      "goalsAgainst": 14,
-      "goalDiff": 4,
+      "losses": 4,
+      "goalsFor": 14,
+      "goalsAgainst": 11,
+      "goalDiff": 3,
       "points": 18,
-      "winRate": 45.5
+      "winRate": 41.7
+    }
+  },
+  {
+    "id": 322,
+    "name": "Hull City AFC",
+    "shortName": "Hull City",
+    "tla": "HUL",
+    "crest": "https://crests.football-data.org/322.png",
+    "clubColors": "Orange / Black",
+    "venue": "Kingston Communications Stadium",
+    "founded": 1904,
+    "coach": "Sergej Jakirović",
+    "record": {
+      "position": 9,
+      "played": 12,
+      "wins": 4,
+      "draws": 5,
+      "losses": 3,
+      "goalsFor": 16,
+      "goalsAgainst": 13,
+      "goalDiff": 3,
+      "points": 17,
+      "winRate": 33.3
     }
   },
   {
@@ -171,7 +217,7 @@
     "founded": 1878,
     "coach": "David Moyes",
     "record": {
-      "position": 8,
+      "position": 10,
       "played": 12,
       "wins": 4,
       "draws": 5,
@@ -194,7 +240,7 @@
     "founded": 1905,
     "coach": "Xabi Alonso",
     "record": {
-      "position": 9,
+      "position": 11,
       "played": 12,
       "wins": 5,
       "draws": 1,
@@ -204,75 +250,6 @@
       "goalDiff": -1,
       "points": 16,
       "winRate": 41.7
-    }
-  },
-  {
-    "id": 73,
-    "name": "Tottenham Hotspur FC",
-    "shortName": "Tottenham",
-    "tla": "TOT",
-    "crest": "https://crests.football-data.org/73.png",
-    "clubColors": "Navy Blue / White",
-    "venue": "Tottenham Hotspur Stadium",
-    "founded": 1882,
-    "coach": "Roberto De Zerbi",
-    "record": {
-      "position": 10,
-      "played": 11,
-      "wins": 4,
-      "draws": 3,
-      "losses": 4,
-      "goalsFor": 12,
-      "goalsAgainst": 11,
-      "goalDiff": 1,
-      "points": 15,
-      "winRate": 36.4
-    }
-  },
-  {
-    "id": 58,
-    "name": "Aston Villa FC",
-    "shortName": "Aston Villa",
-    "tla": "AVL",
-    "crest": "https://crests.football-data.org/58.png",
-    "clubColors": "Claret / Sky Blue",
-    "venue": "Villa Park",
-    "founded": 1872,
-    "coach": "Unai Emery",
-    "record": {
-      "position": 11,
-      "played": 12,
-      "wins": 3,
-      "draws": 6,
-      "losses": 3,
-      "goalsFor": 16,
-      "goalsAgainst": 19,
-      "goalDiff": -3,
-      "points": 15,
-      "winRate": 25
-    }
-  },
-  {
-    "id": 322,
-    "name": "Hull City AFC",
-    "shortName": "Hull City",
-    "tla": "HUL",
-    "crest": "https://crests.football-data.org/322.png",
-    "clubColors": "Orange / Black",
-    "venue": "Kingston Communications Stadium",
-    "founded": 1904,
-    "coach": "Sergej Jakirović",
-    "record": {
-      "position": 12,
-      "played": 11,
-      "wins": 3,
-      "draws": 5,
-      "losses": 3,
-      "goalsFor": 13,
-      "goalsAgainst": 11,
-      "goalDiff": 2,
-      "points": 14,
-      "winRate": 27.3
     }
   },
   {
@@ -286,16 +263,39 @@
     "founded": 1881,
     "coach": "Matthias Jaissle",
     "record": {
-      "position": 13,
-      "played": 11,
-      "wins": 3,
+      "position": 12,
+      "played": 12,
+      "wins": 4,
       "draws": 4,
       "losses": 4,
-      "goalsFor": 15,
+      "goalsFor": 16,
       "goalsAgainst": 18,
+      "goalDiff": -2,
+      "points": 16,
+      "winRate": 33.3
+    }
+  },
+  {
+    "id": 58,
+    "name": "Aston Villa FC",
+    "shortName": "Aston Villa",
+    "tla": "AVL",
+    "crest": "https://crests.football-data.org/58.png",
+    "clubColors": "Claret / Sky Blue",
+    "venue": "Villa Park",
+    "founded": 1872,
+    "coach": "Unai Emery",
+    "record": {
+      "position": 13,
+      "played": 12,
+      "wins": 3,
+      "draws": 6,
+      "losses": 3,
+      "goalsFor": 16,
+      "goalsAgainst": 19,
       "goalDiff": -3,
-      "points": 13,
-      "winRate": 27.3
+      "points": 15,
+      "winRate": 25
     }
   },
   {
@@ -379,15 +379,15 @@
     "coach": "Arbeloa",
     "record": {
       "position": 17,
-      "played": 11,
+      "played": 12,
       "wins": 2,
       "draws": 5,
-      "losses": 4,
-      "goalsFor": 11,
-      "goalsAgainst": 13,
-      "goalDiff": -2,
+      "losses": 5,
+      "goalsFor": 12,
+      "goalsAgainst": 15,
+      "goalDiff": -3,
       "points": 11,
-      "winRate": 18.2
+      "winRate": 16.7
     }
   },
   {
@@ -402,15 +402,15 @@
     "coach": "Regis Le Bris",
     "record": {
       "position": 18,
-      "played": 11,
+      "played": 12,
       "wins": 2,
       "draws": 3,
-      "losses": 6,
+      "losses": 7,
       "goalsFor": 8,
-      "goalsAgainst": 17,
-      "goalDiff": -9,
+      "goalsAgainst": 19,
+      "goalDiff": -11,
       "points": 9,
-      "winRate": 18.2
+      "winRate": 16.7
     }
   },
   {
@@ -448,15 +448,15 @@
     "coach": "Pierre Sage",
     "record": {
       "position": 20,
-      "played": 11,
+      "played": 12,
       "wins": 2,
       "draws": 1,
-      "losses": 8,
-      "goalsFor": 12,
-      "goalsAgainst": 27,
-      "goalDiff": -15,
+      "losses": 9,
+      "goalsFor": 14,
+      "goalsAgainst": 30,
+      "goalDiff": -16,
       "points": 7,
-      "winRate": 18.2
+      "winRate": 16.7
     }
   }
 ]
