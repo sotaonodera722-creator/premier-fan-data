@@ -594,7 +594,7 @@
     "nationality": "Switzerland",
     "isJapanese": false,
     "goals": 2,
-    "assists": 3,
+    "assists": 4,
     "appearances": 9
   },
   {
@@ -645,7 +645,7 @@
     "age": 20,
     "nationality": "Brazil",
     "isJapanese": false,
-    "goals": 2,
+    "goals": 3,
     "assists": 0,
     "appearances": 11
   },
@@ -4701,7 +4701,7 @@
     "age": 26,
     "nationality": "England",
     "isJapanese": false,
-    "goals": 2,
+    "goals": 3,
     "assists": 1,
     "appearances": 12
   },
@@ -4832,7 +4832,7 @@
     "nationality": "Paraguay",
     "isJapanese": false,
     "goals": 2,
-    "assists": 2,
+    "assists": 3,
     "appearances": 12
   },
   {
@@ -4909,7 +4909,7 @@
     "age": 22,
     "nationality": "Brazil",
     "isJapanese": false,
-    "goals": 2,
+    "goals": 3,
     "assists": 1,
     "appearances": 12
   },
@@ -6171,7 +6171,7 @@
     "nationality": "Italy",
     "isJapanese": false,
     "goals": 1,
-    "assists": 0,
+    "assists": 1,
     "appearances": 12
   },
   {
@@ -6339,7 +6339,7 @@
     "age": 25,
     "nationality": "Germany",
     "isJapanese": false,
-    "goals": 3,
+    "goals": 4,
     "assists": 0,
     "appearances": 12
   },
