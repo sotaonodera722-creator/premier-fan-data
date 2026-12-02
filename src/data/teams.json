@@ -299,6 +299,29 @@
     }
   },
   {
+    "id": 1076,
+    "name": "Coventry City FC",
+    "shortName": "Coventry City",
+    "tla": "COV",
+    "crest": "https://crests.football-data.org/1076.png",
+    "clubColors": "Sky Blue / White",
+    "venue": "Coventry Building Society Arena",
+    "founded": 1883,
+    "coach": "Frank Lampard",
+    "record": {
+      "position": 14,
+      "played": 13,
+      "wins": 5,
+      "draws": 0,
+      "losses": 8,
+      "goalsFor": 15,
+      "goalsAgainst": 24,
+      "goalDiff": -9,
+      "points": 15,
+      "winRate": 38.5
+    }
+  },
+  {
     "id": 351,
     "name": "Nottingham Forest FC",
     "shortName": "Nottingham",
@@ -309,7 +332,7 @@
     "founded": 1865,
     "coach": "Oliver Glasner",
     "record": {
-      "position": 14,
+      "position": 15,
       "played": 12,
       "wins": 3,
       "draws": 3,
@@ -332,39 +355,16 @@
     "founded": 1887,
     "coach": "Gary O'Neil",
     "record": {
-      "position": 15,
-      "played": 12,
+      "position": 16,
+      "played": 13,
       "wins": 3,
       "draws": 3,
-      "losses": 6,
+      "losses": 7,
       "goalsFor": 17,
-      "goalsAgainst": 24,
-      "goalDiff": -7,
+      "goalsAgainst": 26,
+      "goalDiff": -9,
       "points": 12,
-      "winRate": 25
-    }
-  },
-  {
-    "id": 1076,
-    "name": "Coventry City FC",
-    "shortName": "Coventry City",
-    "tla": "COV",
-    "crest": "https://crests.football-data.org/1076.png",
-    "clubColors": "Sky Blue / White",
-    "venue": "Coventry Building Society Arena",
-    "founded": 1883,
-    "coach": "Frank Lampard",
-    "record": {
-      "position": 16,
-      "played": 12,
-      "wins": 4,
-      "draws": 0,
-      "losses": 8,
-      "goalsFor": 13,
-      "goalsAgainst": 24,
-      "goalDiff": -11,
-      "points": 12,
-      "winRate": 33.3
+      "winRate": 23.1
     }
   },
   {
