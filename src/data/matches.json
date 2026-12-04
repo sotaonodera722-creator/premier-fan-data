@@ -2,8 +2,8 @@
   "meta": {
     "competition": "Premier League",
     "season": "2026/27",
-    "currentMatchday": 13,
-    "lastUpdated": "2026-12-03T17:55:41.147Z",
+    "currentMatchday": 14,
+    "lastUpdated": "2026-12-04T10:08:41.238Z",
     "source": "football-data.org"
   },
   "matches": [
@@ -1342,100 +1342,100 @@
       "id": 560663,
       "matchday": 13,
       "utcDate": "2026-12-02T19:30:00Z",
-      "status": "TIMED",
-      "played": false,
+      "status": "FINISHED",
+      "played": true,
       "homeTeamId": 64,
       "awayTeamId": 71,
-      "homeGoals": null,
-      "awayGoals": null
+      "homeGoals": 2,
+      "awayGoals": 1
     },
     {
       "id": 560664,
       "matchday": 13,
       "utcDate": "2026-12-02T19:30:00Z",
-      "status": "TIMED",
-      "played": false,
+      "status": "FINISHED",
+      "played": true,
       "homeTeamId": 322,
       "awayTeamId": 351,
-      "homeGoals": null,
-      "awayGoals": null
+      "homeGoals": 1,
+      "awayGoals": 1
     },
     {
       "id": 560665,
       "matchday": 13,
       "utcDate": "2026-12-02T19:30:00Z",
-      "status": "TIMED",
-      "played": false,
+      "status": "FINISHED",
+      "played": true,
       "homeTeamId": 61,
       "awayTeamId": 354,
-      "homeGoals": null,
-      "awayGoals": null
+      "homeGoals": 2,
+      "awayGoals": 1
     },
     {
       "id": 560669,
       "matchday": 13,
       "utcDate": "2026-12-02T19:30:00Z",
-      "status": "TIMED",
-      "played": false,
+      "status": "FINISHED",
+      "played": true,
       "homeTeamId": 65,
       "awayTeamId": 341,
-      "homeGoals": null,
-      "awayGoals": null
+      "homeGoals": 2,
+      "awayGoals": 0
     },
     {
       "id": 560666,
       "matchday": 13,
       "utcDate": "2026-12-02T20:15:00Z",
-      "status": "TIMED",
-      "played": false,
+      "status": "FINISHED",
+      "played": true,
       "homeTeamId": 58,
       "awayTeamId": 62,
-      "homeGoals": null,
-      "awayGoals": null
+      "homeGoals": 2,
+      "awayGoals": 1
     },
     {
       "id": 560667,
       "matchday": 13,
       "utcDate": "2026-12-02T20:15:00Z",
-      "status": "TIMED",
-      "played": false,
+      "status": "FINISHED",
+      "played": true,
       "homeTeamId": 402,
       "awayTeamId": 57,
-      "homeGoals": null,
-      "awayGoals": null
+      "homeGoals": 1,
+      "awayGoals": 1
     },
     {
       "id": 560670,
       "matchday": 13,
       "utcDate": "2026-12-02T20:15:00Z",
-      "status": "TIMED",
-      "played": false,
+      "status": "FINISHED",
+      "played": true,
       "homeTeamId": 67,
       "awayTeamId": 66,
-      "homeGoals": null,
-      "awayGoals": null
+      "homeGoals": 2,
+      "awayGoals": 1
     },
     {
       "id": 560671,
       "matchday": 13,
       "utcDate": "2026-12-02T20:15:00Z",
-      "status": "TIMED",
-      "played": false,
+      "status": "FINISHED",
+      "played": true,
       "homeTeamId": 1044,
       "awayTeamId": 397,
-      "homeGoals": null,
-      "awayGoals": null
+      "homeGoals": 0,
+      "awayGoals": 0
     },
     {
       "id": 560662,
       "matchday": 13,
       "utcDate": "2026-12-03T20:00:00Z",
-      "status": "TIMED",
-      "played": false,
+      "status": "FINISHED",
+      "played": true,
       "homeTeamId": 73,
       "awayTeamId": 63,
-      "homeGoals": null,
-      "awayGoals": null
+      "homeGoals": 1,
+      "awayGoals": 1
     },
     {
       "id": 560676,

@@ -161,6 +161,29 @@
     }
   },
   {
+    "id": 73,
+    "name": "Tottenham Hotspur FC",
+    "shortName": "Tottenham",
+    "tla": "TOT",
+    "crest": "https://crests.football-data.org/73.png",
+    "clubColors": "Navy Blue / White",
+    "venue": "Tottenham Hotspur Stadium",
+    "founded": 1882,
+    "coach": "Roberto De Zerbi",
+    "record": {
+      "position": 8,
+      "played": 13,
+      "wins": 5,
+      "draws": 4,
+      "losses": 4,
+      "goalsFor": 15,
+      "goalsAgainst": 12,
+      "goalDiff": 3,
+      "points": 19,
+      "winRate": 38.5
+    }
+  },
+  {
     "id": 61,
     "name": "Chelsea FC",
     "shortName": "Chelsea",
@@ -171,7 +194,7 @@
     "founded": 1905,
     "coach": "Xabi Alonso",
     "record": {
-      "position": 8,
+      "position": 9,
       "played": 13,
       "wins": 6,
       "draws": 1,
@@ -194,7 +217,7 @@
     "founded": 1881,
     "coach": "Matthias Jaissle",
     "record": {
-      "position": 9,
+      "position": 10,
       "played": 13,
       "wins": 5,
       "draws": 4,
@@ -217,7 +240,7 @@
     "founded": 1904,
     "coach": "Sergej Jakirović",
     "record": {
-      "position": 10,
+      "position": 11,
       "played": 13,
       "wins": 4,
       "draws": 6,
@@ -227,29 +250,6 @@
       "goalDiff": 3,
       "points": 18,
       "winRate": 30.8
-    }
-  },
-  {
-    "id": 73,
-    "name": "Tottenham Hotspur FC",
-    "shortName": "Tottenham",
-    "tla": "TOT",
-    "crest": "https://crests.football-data.org/73.png",
-    "clubColors": "Navy Blue / White",
-    "venue": "Tottenham Hotspur Stadium",
-    "founded": 1882,
-    "coach": "Roberto De Zerbi",
-    "record": {
-      "position": 11,
-      "played": 12,
-      "wins": 5,
-      "draws": 3,
-      "losses": 4,
-      "goalsFor": 14,
-      "goalsAgainst": 11,
-      "goalDiff": 3,
-      "points": 18,
-      "winRate": 41.7
     }
   },
   {
@@ -345,29 +345,6 @@
     }
   },
   {
-    "id": 349,
-    "name": "Ipswich Town FC",
-    "shortName": "Ipswich Town",
-    "tla": "IPS",
-    "crest": "https://crests.football-data.org/349.png",
-    "clubColors": "Blue / White",
-    "venue": "Portman Road Stadium",
-    "founded": 1887,
-    "coach": "Gary O'Neil",
-    "record": {
-      "position": 16,
-      "played": 13,
-      "wins": 3,
-      "draws": 3,
-      "losses": 7,
-      "goalsFor": 17,
-      "goalsAgainst": 26,
-      "goalDiff": -9,
-      "points": 12,
-      "winRate": 23.1
-    }
-  },
-  {
     "id": 63,
     "name": "Fulham FC",
     "shortName": "Fulham",
@@ -378,16 +355,39 @@
     "founded": 1879,
     "coach": "Arbeloa",
     "record": {
-      "position": 17,
-      "played": 12,
+      "position": 16,
+      "played": 13,
       "wins": 2,
-      "draws": 5,
+      "draws": 6,
       "losses": 5,
-      "goalsFor": 12,
-      "goalsAgainst": 15,
+      "goalsFor": 13,
+      "goalsAgainst": 16,
       "goalDiff": -3,
-      "points": 11,
-      "winRate": 16.7
+      "points": 12,
+      "winRate": 15.4
+    }
+  },
+  {
+    "id": 349,
+    "name": "Ipswich Town FC",
+    "shortName": "Ipswich Town",
+    "tla": "IPS",
+    "crest": "https://crests.football-data.org/349.png",
+    "clubColors": "Blue / White",
+    "venue": "Portman Road Stadium",
+    "founded": 1887,
+    "coach": "Gary O'Neil",
+    "record": {
+      "position": 17,
+      "played": 13,
+      "wins": 3,
+      "draws": 3,
+      "losses": 7,
+      "goalsFor": 17,
+      "goalsAgainst": 26,
+      "goalDiff": -9,
+      "points": 12,
+      "winRate": 23.1
     }
   },
   {
