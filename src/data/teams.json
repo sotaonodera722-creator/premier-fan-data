@@ -11,15 +11,15 @@
     "coach": "Mikel Arteta",
     "record": {
       "position": 1,
-      "played": 13,
+      "played": 14,
       "wins": 9,
-      "draws": 3,
+      "draws": 4,
       "losses": 1,
-      "goalsFor": 20,
-      "goalsAgainst": 10,
+      "goalsFor": 21,
+      "goalsAgainst": 11,
       "goalDiff": 10,
-      "points": 30,
-      "winRate": 69.2
+      "points": 31,
+      "winRate": 64.3
     }
   },
   {
@@ -218,38 +218,15 @@
     "coach": "Roberto De Zerbi",
     "record": {
       "position": 10,
-      "played": 13,
+      "played": 14,
       "wins": 5,
-      "draws": 4,
+      "draws": 5,
       "losses": 4,
-      "goalsFor": 15,
-      "goalsAgainst": 12,
+      "goalsFor": 16,
+      "goalsAgainst": 13,
       "goalDiff": 3,
-      "points": 19,
-      "winRate": 38.5
-    }
-  },
-  {
-    "id": 67,
-    "name": "Newcastle United FC",
-    "shortName": "Newcastle",
-    "tla": "NEW",
-    "crest": "https://crests.football-data.org/67.png",
-    "clubColors": "Black / White",
-    "venue": "St. James' Park",
-    "founded": 1881,
-    "coach": "Matthias Jaissle",
-    "record": {
-      "position": 11,
-      "played": 13,
-      "wins": 5,
-      "draws": 4,
-      "losses": 4,
-      "goalsFor": 18,
-      "goalsAgainst": 19,
-      "goalDiff": -1,
-      "points": 19,
-      "winRate": 38.5
+      "points": 20,
+      "winRate": 35.7
     }
   },
   {
@@ -263,7 +240,7 @@
     "founded": 1872,
     "coach": "Unai Emery",
     "record": {
-      "position": 12,
+      "position": 11,
       "played": 14,
       "wins": 4,
       "draws": 7,
@@ -273,6 +250,29 @@
       "goalDiff": -2,
       "points": 19,
       "winRate": 28.6
+    }
+  },
+  {
+    "id": 67,
+    "name": "Newcastle United FC",
+    "shortName": "Newcastle",
+    "tla": "NEW",
+    "crest": "https://crests.football-data.org/67.png",
+    "clubColors": "Black / White",
+    "venue": "St. James' Park",
+    "founded": 1881,
+    "coach": "Matthias Jaissle",
+    "record": {
+      "position": 12,
+      "played": 14,
+      "wins": 5,
+      "draws": 4,
+      "losses": 5,
+      "goalsFor": 18,
+      "goalsAgainst": 20,
+      "goalDiff": -2,
+      "points": 19,
+      "winRate": 35.7
     }
   },
   {
@@ -287,15 +287,15 @@
     "coach": "David Moyes",
     "record": {
       "position": 13,
-      "played": 13,
+      "played": 14,
       "wins": 4,
-      "draws": 5,
+      "draws": 6,
       "losses": 4,
-      "goalsFor": 14,
-      "goalsAgainst": 17,
+      "goalsFor": 16,
+      "goalsAgainst": 19,
       "goalDiff": -3,
-      "points": 17,
-      "winRate": 30.8
+      "points": 18,
+      "winRate": 28.6
     }
   },
   {
@@ -356,15 +356,15 @@
     "coach": "Arbeloa",
     "record": {
       "position": 16,
-      "played": 13,
+      "played": 14,
       "wins": 2,
-      "draws": 6,
+      "draws": 7,
       "losses": 5,
-      "goalsFor": 13,
-      "goalsAgainst": 16,
+      "goalsFor": 15,
+      "goalsAgainst": 18,
       "goalDiff": -3,
-      "points": 12,
-      "winRate": 15.4
+      "points": 13,
+      "winRate": 14.3
     }
   },
   {
@@ -391,29 +391,6 @@
     }
   },
   {
-    "id": 66,
-    "name": "Manchester United FC",
-    "shortName": "Man United",
-    "tla": "MUN",
-    "crest": "https://crests.football-data.org/66.png",
-    "clubColors": "Red / White",
-    "venue": "Old Trafford",
-    "founded": 1878,
-    "coach": "Michael Carrick",
-    "record": {
-      "position": 18,
-      "played": 14,
-      "wins": 2,
-      "draws": 5,
-      "losses": 7,
-      "goalsFor": 18,
-      "goalsAgainst": 30,
-      "goalDiff": -12,
-      "points": 11,
-      "winRate": 14.3
-    }
-  },
-  {
     "id": 71,
     "name": "Sunderland AFC",
     "shortName": "Sunderland",
@@ -424,16 +401,39 @@
     "founded": 1879,
     "coach": "Regis Le Bris",
     "record": {
-      "position": 19,
-      "played": 13,
-      "wins": 2,
+      "position": 18,
+      "played": 14,
+      "wins": 3,
       "draws": 3,
       "losses": 8,
-      "goalsFor": 9,
+      "goalsFor": 10,
       "goalsAgainst": 21,
+      "goalDiff": -11,
+      "points": 12,
+      "winRate": 21.4
+    }
+  },
+  {
+    "id": 66,
+    "name": "Manchester United FC",
+    "shortName": "Man United",
+    "tla": "MUN",
+    "crest": "https://crests.football-data.org/66.png",
+    "clubColors": "Red / White",
+    "venue": "Old Trafford",
+    "founded": 1878,
+    "coach": "Michael Carrick",
+    "record": {
+      "position": 19,
+      "played": 14,
+      "wins": 2,
+      "draws": 5,
+      "losses": 7,
+      "goalsFor": 18,
+      "goalsAgainst": 30,
       "goalDiff": -12,
-      "points": 9,
-      "winRate": 15.4
+      "points": 11,
+      "winRate": 14.3
     }
   },
   {
