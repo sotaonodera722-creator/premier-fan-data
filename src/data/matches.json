@@ -3,7 +3,7 @@
     "competition": "Premier League",
     "season": "2026/27",
     "currentMatchday": 14,
-    "lastUpdated": "2026-12-05T16:53:17.194Z",
+    "lastUpdated": "2026-12-06T01:32:03.588Z",
     "source": "football-data.org"
   },
   "matches": [
@@ -1452,67 +1452,67 @@
       "id": 560674,
       "matchday": 14,
       "utcDate": "2026-12-05T15:00:00Z",
-      "status": "IN_PLAY",
-      "played": false,
+      "status": "FINISHED",
+      "played": true,
       "homeTeamId": 341,
       "awayTeamId": 349,
-      "homeGoals": 1,
+      "homeGoals": 2,
       "awayGoals": 1
     },
     {
       "id": 560678,
       "matchday": 14,
       "utcDate": "2026-12-05T15:00:00Z",
-      "status": "IN_PLAY",
-      "played": false,
+      "status": "FINISHED",
+      "played": true,
       "homeTeamId": 1044,
       "awayTeamId": 322,
-      "homeGoals": 1,
+      "homeGoals": 0,
       "awayGoals": 2
     },
     {
       "id": 560679,
       "matchday": 14,
       "utcDate": "2026-12-05T15:00:00Z",
-      "status": "IN_PLAY",
-      "played": false,
+      "status": "FINISHED",
+      "played": true,
       "homeTeamId": 58,
       "awayTeamId": 354,
-      "homeGoals": 2,
+      "homeGoals": 3,
       "awayGoals": 3
     },
     {
       "id": 560673,
       "matchday": 14,
       "utcDate": "2026-12-05T16:35:00Z",
-      "status": "IN_PLAY",
-      "played": false,
+      "status": "FINISHED",
+      "played": true,
       "homeTeamId": 66,
       "awayTeamId": 1076,
-      "homeGoals": 1,
-      "awayGoals": 0
+      "homeGoals": 3,
+      "awayGoals": 1
     },
     {
       "id": 560680,
       "matchday": 14,
       "utcDate": "2026-12-05T17:30:00Z",
-      "status": "TIMED",
-      "played": false,
+      "status": "FINISHED",
+      "played": true,
       "homeTeamId": 351,
       "awayTeamId": 397,
-      "homeGoals": null,
-      "awayGoals": null
+      "homeGoals": 0,
+      "awayGoals": 0
     },
     {
       "id": 560677,
       "matchday": 14,
       "utcDate": "2026-12-05T20:00:00Z",
-      "status": "TIMED",
-      "played": false,
+      "status": "FINISHED",
+      "played": true,
       "homeTeamId": 402,
       "awayTeamId": 65,
-      "homeGoals": null,
-      "awayGoals": null
+      "homeGoals": 1,
+      "awayGoals": 1
     },
     {
       "id": 560675,
