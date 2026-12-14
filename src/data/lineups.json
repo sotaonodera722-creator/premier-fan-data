@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "highlightly.net",
-    "lastUpdated": "2026-12-12T23:46:37.299Z"
+    "lastUpdated": "2026-12-14T06:10:21.277Z"
   },
   "lineups": {
     "560542": {
@@ -102664,6 +102664,2213 @@
         }
       }
     },
+    "560682": {
+      "matchId": 560682,
+      "homeTeam": {
+        "teamId": 71,
+        "formation": "4-2-3-1",
+        "startXI": [
+          [
+            {
+              "name": "R. Roefs",
+              "number": 22,
+              "position": "Goalkeeper",
+              "id": 31320450
+            }
+          ],
+          [
+            {
+              "name": "Reinildo",
+              "number": 17,
+              "position": "Defender",
+              "id": 3578379
+            },
+            {
+              "name": "L. O'Nien",
+              "number": 13,
+              "position": "Defender",
+              "id": 3205825
+            },
+            {
+              "name": "K. Danso",
+              "number": 4,
+              "position": "Defender",
+              "id": 4071361
+            },
+            {
+              "name": "N. Mukiele",
+              "number": 20,
+              "position": "Defender",
+              "id": 184660
+            }
+          ],
+          [
+            {
+              "name": "C. Rigg",
+              "number": 11,
+              "position": "Midfielder",
+              "id": 54611515
+            },
+            {
+              "name": "Jules Ahoka",
+              "number": 29,
+              "position": "Midfielder",
+              "id": 106660722
+            }
+          ],
+          [
+            {
+              "name": "C. Talbi",
+              "number": 7,
+              "position": "Midfielder",
+              "id": 54202253
+            },
+            {
+              "name": "N. Angulo",
+              "number": 10,
+              "position": "Midfielder",
+              "id": 50158577
+            },
+            {
+              "name": "T. Hume",
+              "number": 32,
+              "position": "Midfielder",
+              "id": 19178635
+            }
+          ],
+          [
+            {
+              "name": "W. Isidor",
+              "number": 18,
+              "position": "Forward",
+              "id": 13538161
+            }
+          ]
+        ],
+        "substitutes": [
+          {
+            "name": "J. Angulo",
+            "number": 50,
+            "position": "Forward",
+            "id": 104046726
+          },
+          {
+            "name": "M. Ellborg",
+            "number": 31,
+            "position": "Goalkeeper",
+            "id": 44831248
+          },
+          {
+            "name": "D. Methalie",
+            "number": 6,
+            "position": "Defender",
+            "id": 72884371
+          },
+          {
+            "name": "J. Bi",
+            "number": 37,
+            "position": "Forward",
+            "id": 79297162
+          },
+          {
+            "name": "M. Fofana",
+            "number": 39,
+            "position": "Forward",
+            "id": 58177182
+          },
+          {
+            "name": "H. Diarra",
+            "number": 19,
+            "position": "Midfielder",
+            "id": 52748745
+          },
+          {
+            "name": "B. Brobbey",
+            "number": 9,
+            "position": "Forward",
+            "id": 6238904
+          },
+          {
+            "name": "T. Proctor",
+            "number": 77,
+            "position": "Midfielder",
+            "id": 89749282
+          },
+          {
+            "name": "Timur Tuterov",
+            "number": 57,
+            "position": "Forward",
+            "id": 64405467
+          }
+        ]
+      },
+      "awayTeam": {
+        "teamId": 351,
+        "formation": "3-4-2-1",
+        "startXI": [
+          [
+            {
+              "name": "M. Sels",
+              "number": 26,
+              "position": "Goalkeeper",
+              "id": 470113
+            }
+          ],
+          [
+            {
+              "name": "Murillo",
+              "number": 5,
+              "position": "Defender",
+              "id": 58555049
+            },
+            {
+              "name": "O. Diomande",
+              "number": 2,
+              "position": "Defender",
+              "id": 57115387
+            },
+            {
+              "name": "Jair",
+              "number": 23,
+              "position": "Defender",
+              "id": 58396625
+            }
+          ],
+          [
+            {
+              "name": "N. Williams",
+              "number": 3,
+              "position": "Midfielder",
+              "id": 22343734
+            },
+            {
+              "name": "X. Schlager",
+              "number": 21,
+              "position": "Midfielder",
+              "id": 176449
+            },
+            {
+              "name": "R. Yates",
+              "number": 22,
+              "position": "Midfielder",
+              "id": 3108259
+            },
+            {
+              "name": "D. Muñoz",
+              "number": 27,
+              "position": "Midfielder",
+              "id": 2211650
+            }
+          ],
+          [
+            {
+              "name": "M. Gibbs-White",
+              "number": 10,
+              "position": "Midfielder",
+              "id": 3018260
+            },
+            {
+              "name": "D. Ndoye",
+              "number": 14,
+              "position": "Midfielder",
+              "id": 7832482
+            }
+          ],
+          [
+            {
+              "name": "L. Delap",
+              "number": 19,
+              "position": "Forward",
+              "id": 26073782
+            }
+          ]
+        ],
+        "substitutes": [
+          {
+            "name": "A. Kalimuendo",
+            "number": 15,
+            "position": "Forward",
+            "id": 23800945
+          },
+          {
+            "name": "C. Wood",
+            "number": 9,
+            "position": "Forward",
+            "id": 3048045
+          },
+          {
+            "name": "Grady Mcdonnell",
+            "number": 49,
+            "position": "Midfielder",
+            "id": 71565942
+          },
+          {
+            "name": "C. Hudson-Odoi",
+            "number": 7,
+            "position": "Forward",
+            "id": 370132
+          },
+          {
+            "name": "I. Sangaré",
+            "number": 6,
+            "position": "Midfielder",
+            "id": 3566143
+          },
+          {
+            "name": "O. Aina",
+            "number": 34,
+            "position": "Defender",
+            "id": 446285
+          },
+          {
+            "name": "N. Milenković",
+            "number": 31,
+            "position": "Defender",
+            "id": 453691
+          },
+          {
+            "name": "L. Netz",
+            "number": 25,
+            "position": "Defender",
+            "id": 26254263
+          },
+          {
+            "name": "John",
+            "number": 12,
+            "position": "Goalkeeper",
+            "id": 11329080
+          }
+        ]
+      },
+      "events": [
+        {
+          "minute": "4",
+          "type": "Goal",
+          "teamId": 71,
+          "player": "Wilson Isidor",
+          "assist": "Trai Hume",
+          "substitutedFor": null
+        },
+        {
+          "minute": "40",
+          "type": "Substitution",
+          "teamId": 71,
+          "player": "Chemsdine Talbi",
+          "assist": null,
+          "substitutedFor": "Malick Fofana"
+        },
+        {
+          "minute": "45+2",
+          "type": "Goal",
+          "teamId": 351,
+          "player": "Dan Ndoye",
+          "assist": null,
+          "substitutedFor": null
+        },
+        {
+          "minute": "45",
+          "type": "Substitution",
+          "teamId": 71,
+          "player": "Wilson Isidor",
+          "assist": null,
+          "substitutedFor": "Brian Brobbey"
+        },
+        {
+          "minute": "52",
+          "type": "Goal",
+          "teamId": 351,
+          "player": "Liam Delap",
+          "assist": "Dan Ndoye",
+          "substitutedFor": null
+        },
+        {
+          "minute": "56",
+          "type": "Yellow Card",
+          "teamId": 71,
+          "player": "Luke O'Nien",
+          "assist": null,
+          "substitutedFor": null
+        },
+        {
+          "minute": "61",
+          "type": "Goal",
+          "teamId": 71,
+          "player": "Luke O'Nien",
+          "assist": "Nordi Mukiele",
+          "substitutedFor": null
+        },
+        {
+          "minute": "62",
+          "type": "Substitution",
+          "teamId": 351,
+          "player": "Ryan Yates",
+          "assist": null,
+          "substitutedFor": "Ibrahim Sangaré"
+        },
+        {
+          "minute": "70",
+          "type": "Substitution",
+          "teamId": 351,
+          "player": "Dan Ndoye",
+          "assist": null,
+          "substitutedFor": "Callum Hudson-Odoi"
+        },
+        {
+          "minute": "71",
+          "type": "Yellow Card",
+          "teamId": 351,
+          "player": "Ousmane Diomande",
+          "assist": null,
+          "substitutedFor": null
+        },
+        {
+          "minute": "77",
+          "type": "Substitution",
+          "teamId": 71,
+          "player": "Nilson Angulo",
+          "assist": null,
+          "substitutedFor": "Habib Diarra"
+        },
+        {
+          "minute": "81",
+          "type": "Yellow Card",
+          "teamId": 351,
+          "player": "Murillo Santiago",
+          "assist": null,
+          "substitutedFor": null
+        },
+        {
+          "minute": "84",
+          "type": "Substitution",
+          "teamId": 351,
+          "player": "Liam Delap",
+          "assist": null,
+          "substitutedFor": "Chris Wood"
+        },
+        {
+          "minute": "86",
+          "type": "Yellow Card",
+          "teamId": 71,
+          "player": "Nordi Mukiele",
+          "assist": null,
+          "substitutedFor": null
+        },
+        {
+          "minute": "90+5",
+          "type": "Yellow Card",
+          "teamId": 351,
+          "player": "Ibrahim Sangaré",
+          "assist": null,
+          "substitutedFor": null
+        }
+      ],
+      "statistics": {
+        "homeTeam": {
+          "teamId": 71,
+          "statistics": [
+            {
+              "displayName": "Expected Goals",
+              "value": 2.27
+            },
+            {
+              "displayName": "Big Chances Created",
+              "value": 2
+            },
+            {
+              "displayName": "Attacks",
+              "value": 64
+            },
+            {
+              "displayName": "Free Kicks",
+              "value": 19
+            },
+            {
+              "displayName": "Expected Assists",
+              "value": 1.14
+            },
+            {
+              "displayName": "Successful Crosses",
+              "value": 2
+            },
+            {
+              "displayName": "Crosses",
+              "value": 15
+            },
+            {
+              "displayName": "Passes Own Half",
+              "value": 180
+            },
+            {
+              "displayName": "Passes Opposition Half",
+              "value": 193
+            },
+            {
+              "displayName": "Successful Long Passes",
+              "value": 23
+            },
+            {
+              "displayName": "Long Passes",
+              "value": 67
+            },
+            {
+              "displayName": "Throw-Ins",
+              "value": 20
+            },
+            {
+              "displayName": "Key Passes",
+              "value": 6
+            },
+            {
+              "displayName": "Passes Into Final Third",
+              "value": 52
+            },
+            {
+              "displayName": "Backward Passes",
+              "value": 53
+            },
+            {
+              "displayName": "Goal Kicks",
+              "value": 5
+            },
+            {
+              "displayName": "Interceptions",
+              "value": 9
+            },
+            {
+              "displayName": "Successful Tackles",
+              "value": 7
+            },
+            {
+              "displayName": "Tackles",
+              "value": 12
+            },
+            {
+              "displayName": "Clearances",
+              "value": 27
+            },
+            {
+              "displayName": "Successful Aerial Duels",
+              "value": 20
+            },
+            {
+              "displayName": "Aerial Duels",
+              "value": 39
+            },
+            {
+              "displayName": "Successful Dribbles",
+              "value": 5
+            },
+            {
+              "displayName": "Dribbles",
+              "value": 13
+            },
+            {
+              "displayName": "Shots accuracy",
+              "value": 0.23
+            },
+            {
+              "displayName": "Failed passes",
+              "value": 94
+            },
+            {
+              "displayName": "Possession",
+              "value": 0.44
+            },
+            {
+              "displayName": "Shots on target",
+              "value": 3
+            },
+            {
+              "displayName": "Corners",
+              "value": 3
+            },
+            {
+              "displayName": "Offsides",
+              "value": 1
+            },
+            {
+              "displayName": "Successful passes",
+              "value": 264
+            },
+            {
+              "displayName": "Red cards",
+              "value": 0
+            },
+            {
+              "displayName": "Shots off target",
+              "value": 6
+            },
+            {
+              "displayName": "Blocked shots",
+              "value": 4
+            },
+            {
+              "displayName": "Shots within penalty area",
+              "value": 8
+            },
+            {
+              "displayName": "Total passes",
+              "value": 358
+            },
+            {
+              "displayName": "Goalkeeper saves",
+              "value": 2
+            },
+            {
+              "displayName": "Fouls",
+              "value": 12
+            },
+            {
+              "displayName": "Yellow cards",
+              "value": 2
+            },
+            {
+              "displayName": "Shots outside penalty area",
+              "value": 5
+            }
+          ]
+        },
+        "awayTeam": {
+          "teamId": 351,
+          "statistics": [
+            {
+              "displayName": "Expected Goals",
+              "value": 2.08
+            },
+            {
+              "displayName": "Big Chances Created",
+              "value": 3
+            },
+            {
+              "displayName": "Attacks",
+              "value": 71
+            },
+            {
+              "displayName": "Free Kicks",
+              "value": 12
+            },
+            {
+              "displayName": "Expected Assists",
+              "value": 0.47
+            },
+            {
+              "displayName": "Successful Crosses",
+              "value": 5
+            },
+            {
+              "displayName": "Crosses",
+              "value": 16
+            },
+            {
+              "displayName": "Passes Own Half",
+              "value": 242
+            },
+            {
+              "displayName": "Passes Opposition Half",
+              "value": 246
+            },
+            {
+              "displayName": "Successful Long Passes",
+              "value": 17
+            },
+            {
+              "displayName": "Long Passes",
+              "value": 49
+            },
+            {
+              "displayName": "Throw-Ins",
+              "value": 15
+            },
+            {
+              "displayName": "Key Passes",
+              "value": 10
+            },
+            {
+              "displayName": "Passes Into Final Third",
+              "value": 73
+            },
+            {
+              "displayName": "Backward Passes",
+              "value": 60
+            },
+            {
+              "displayName": "Goal Kicks",
+              "value": 9
+            },
+            {
+              "displayName": "Interceptions",
+              "value": 6
+            },
+            {
+              "displayName": "Successful Tackles",
+              "value": 7
+            },
+            {
+              "displayName": "Tackles",
+              "value": 12
+            },
+            {
+              "displayName": "Clearances",
+              "value": 25
+            },
+            {
+              "displayName": "Successful Aerial Duels",
+              "value": 19
+            },
+            {
+              "displayName": "Aerial Duels",
+              "value": 39
+            },
+            {
+              "displayName": "Successful Dribbles",
+              "value": 4
+            },
+            {
+              "displayName": "Dribbles",
+              "value": 7
+            },
+            {
+              "displayName": "Shots accuracy",
+              "value": 0.38
+            },
+            {
+              "displayName": "Failed passes",
+              "value": 96
+            },
+            {
+              "displayName": "Possession",
+              "value": 0.56
+            },
+            {
+              "displayName": "Shots on target",
+              "value": 5
+            },
+            {
+              "displayName": "Corners",
+              "value": 2
+            },
+            {
+              "displayName": "Offsides",
+              "value": 1
+            },
+            {
+              "displayName": "Successful passes",
+              "value": 376
+            },
+            {
+              "displayName": "Red cards",
+              "value": 0
+            },
+            {
+              "displayName": "Shots off target",
+              "value": 5
+            },
+            {
+              "displayName": "Blocked shots",
+              "value": 3
+            },
+            {
+              "displayName": "Shots within penalty area",
+              "value": 8
+            },
+            {
+              "displayName": "Total passes",
+              "value": 472
+            },
+            {
+              "displayName": "Goalkeeper saves",
+              "value": 1
+            },
+            {
+              "displayName": "Fouls",
+              "value": 19
+            },
+            {
+              "displayName": "Yellow cards",
+              "value": 3
+            },
+            {
+              "displayName": "Shots outside penalty area",
+              "value": 5
+            }
+          ]
+        }
+      }
+    },
+    "560683": {
+      "matchId": 560683,
+      "homeTeam": {
+        "teamId": 354,
+        "formation": "3-4-2-1",
+        "startXI": [
+          [
+            {
+              "name": "D. Henderson",
+              "number": 1,
+              "position": "Goalkeeper",
+              "id": 3073322
+            }
+          ],
+          [
+            {
+              "name": "J. Canvot",
+              "number": 6,
+              "position": "Defender",
+              "id": 66454353
+            },
+            {
+              "name": "A. Disasi",
+              "number": 5,
+              "position": "Defender",
+              "id": 3541832
+            },
+            {
+              "name": "C. Richards",
+              "number": 26,
+              "position": "Defender",
+              "id": 20438943
+            }
+          ],
+          [
+            {
+              "name": "B. Chilwell",
+              "number": 33,
+              "position": "Midfielder",
+              "id": 472367
+            },
+            {
+              "name": "A. Wharton",
+              "number": 20,
+              "position": "Midfielder",
+              "id": 46384576
+            },
+            {
+              "name": "D. Kamada",
+              "number": 18,
+              "position": "Midfielder",
+              "id": 418915
+            },
+            {
+              "name": "Óscar Mingueza",
+              "number": 30,
+              "position": "Midfielder",
+              "id": 26196786
+            }
+          ],
+          [
+            {
+              "name": "Yeremy Pino",
+              "number": 10,
+              "position": "Midfielder",
+              "id": 29660540
+            },
+            {
+              "name": "D. Osorio",
+              "number": 24,
+              "position": "Midfielder",
+              "id": 49445991
+            }
+          ],
+          [
+            {
+              "name": "J. Mateta",
+              "number": 14,
+              "position": "Forward",
+              "id": 4174401
+            }
+          ]
+        ],
+        "substitutes": [
+          {
+            "name": "J. Strand Larsen",
+            "number": 22,
+            "position": "Forward",
+            "id": 327306
+          },
+          {
+            "name": "E. Nketiah",
+            "number": 9,
+            "position": "Forward",
+            "id": 236502
+          },
+          {
+            "name": "D. McNeil",
+            "number": 11,
+            "position": "Forward",
+            "id": 3047723
+          },
+          {
+            "name": "W. Hughes",
+            "number": 19,
+            "position": "Midfielder",
+            "id": 3027920
+          },
+          {
+            "name": "J. Lerma",
+            "number": 8,
+            "position": "Midfielder",
+            "id": 401044
+          },
+          {
+            "name": "Q. Timber",
+            "number": 23,
+            "position": "Midfielder",
+            "id": 6238421
+          },
+          {
+            "name": "A. Khalaili",
+            "number": 25,
+            "position": "Defender",
+            "id": 54536489
+          },
+          {
+            "name": "T. Tomiyasu",
+            "number": 17,
+            "position": "Defender",
+            "id": 418271
+          },
+          {
+            "name": "R. Matthews",
+            "number": 31,
+            "position": "Goalkeeper",
+            "id": 3169278
+          }
+        ]
+      },
+      "awayTeam": {
+        "teamId": 66,
+        "formation": "4-2-3-1",
+        "startXI": [
+          [
+            {
+              "name": "S. Lammens",
+              "number": 1,
+              "position": "Goalkeeper",
+              "id": 26164425
+            }
+          ],
+          [
+            {
+              "name": "L. Shaw",
+              "number": 23,
+              "position": "Defender",
+              "id": 143605
+            },
+            {
+              "name": "A. Heaven",
+              "number": 26,
+              "position": "Defender",
+              "id": 64775123
+            },
+            {
+              "name": "H. Maguire",
+              "number": 5,
+              "position": "Defender",
+              "id": 472689
+            },
+            {
+              "name": "Diogo Dalot",
+              "number": 2,
+              "position": "Defender",
+              "id": 142800
+            }
+          ],
+          [
+            {
+              "name": "Andrey Santos",
+              "number": 17,
+              "position": "Midfielder",
+              "id": 49239428
+            },
+            {
+              "name": "Y. Tielemans",
+              "number": 18,
+              "position": "Midfielder",
+              "id": 471240
+            }
+          ],
+          [
+            {
+              "name": "M. Mount",
+              "number": 7,
+              "position": "Midfielder",
+              "id": 3094574
+            },
+            {
+              "name": "Bruno Fernandes",
+              "number": 8,
+              "position": "Midfielder",
+              "id": 239239
+            },
+            {
+              "name": "B. Mbeumo",
+              "number": 19,
+              "position": "Midfielder",
+              "id": 3314983
+            }
+          ],
+          [
+            {
+              "name": "J. Zirkzee",
+              "number": 11,
+              "position": "Forward",
+              "id": 11286254
+            }
+          ]
+        ],
+        "substitutes": [
+          {
+            "name": "K. Darlow",
+            "number": 12,
+            "position": "Goalkeeper",
+            "id": 3040639
+          },
+          {
+            "name": "N. Mazraoui",
+            "number": 3,
+            "position": "Defender",
+            "id": 87899
+          },
+          {
+            "name": "H. Amass",
+            "number": 41,
+            "position": "Defender",
+            "id": 64893458
+          },
+          {
+            "name": "P. Dorgu",
+            "number": 13,
+            "position": "Defender",
+            "id": 61574926
+          },
+          {
+            "name": "K. Mainoo",
+            "number": 37,
+            "position": "Midfielder",
+            "id": 45775996
+          },
+          {
+            "name": "A. Diallo",
+            "number": 16,
+            "position": "Forward",
+            "id": 25437671
+          },
+          {
+            "name": "S. Lacey",
+            "number": 31,
+            "position": "Forward",
+            "id": 89751536
+          },
+          {
+            "name": "M. Rashford",
+            "number": 9,
+            "position": "Forward",
+            "id": 146503
+          },
+          {
+            "name": "Daniel Armer",
+            "number": 57,
+            "position": "Defender",
+            "id": 65531340
+          }
+        ]
+      },
+      "events": [
+        {
+          "minute": "14",
+          "type": "Yellow Card",
+          "teamId": 354,
+          "player": "Yeremy Pino",
+          "assist": null,
+          "substitutedFor": null
+        },
+        {
+          "minute": "35",
+          "type": "Goal",
+          "teamId": 354,
+          "player": "Jean-Philippe Mateta",
+          "assist": "Dario Osorio",
+          "substitutedFor": null
+        },
+        {
+          "minute": "45",
+          "type": "Substitution",
+          "teamId": 66,
+          "player": "Joshua Zirkzee",
+          "assist": null,
+          "substitutedFor": "Marcus Rashford"
+        },
+        {
+          "minute": "59",
+          "type": "Goal",
+          "teamId": 354,
+          "player": "Jean-Philippe Mateta",
+          "assist": "Dario Osorio",
+          "substitutedFor": null
+        },
+        {
+          "minute": "61",
+          "type": "Yellow Card",
+          "teamId": 66,
+          "player": "Bryan Mbeumo",
+          "assist": null,
+          "substitutedFor": null
+        },
+        {
+          "minute": "63",
+          "type": "Substitution",
+          "teamId": 66,
+          "player": "Youri Tielemans",
+          "assist": null,
+          "substitutedFor": "Kobbie Mainoo"
+        },
+        {
+          "minute": "63",
+          "type": "Substitution",
+          "teamId": 66,
+          "player": "Ayden Heaven",
+          "assist": null,
+          "substitutedFor": "Patrick Dorgu"
+        },
+        {
+          "minute": "72",
+          "type": "Substitution",
+          "teamId": 66,
+          "player": "Andrey Santos",
+          "assist": null,
+          "substitutedFor": "Shea Lacey"
+        },
+        {
+          "minute": "72",
+          "type": "Substitution",
+          "teamId": 354,
+          "player": "Oscar Mingueza",
+          "assist": null,
+          "substitutedFor": "Anan Khalaili"
+        },
+        {
+          "minute": "77",
+          "type": "Substitution",
+          "teamId": 354,
+          "player": "Dario Osorio",
+          "assist": null,
+          "substitutedFor": "Jefferson Lerma"
+        },
+        {
+          "minute": "81",
+          "type": "Goal",
+          "teamId": 66,
+          "player": "Bryan Mbeumo",
+          "assist": "Marcus Rashford",
+          "substitutedFor": null
+        },
+        {
+          "minute": "86",
+          "type": "Substitution",
+          "teamId": 354,
+          "player": "Yeremy Pino",
+          "assist": null,
+          "substitutedFor": "Dwight McNeil"
+        },
+        {
+          "minute": "87",
+          "type": "Substitution",
+          "teamId": 66,
+          "player": "Diogo Dalot",
+          "assist": null,
+          "substitutedFor": "Amad Diallo"
+        }
+      ],
+      "statistics": {
+        "homeTeam": {
+          "teamId": 354,
+          "statistics": [
+            {
+              "displayName": "Expected Goals",
+              "value": 1.86
+            },
+            {
+              "displayName": "Big Chances Created",
+              "value": 4
+            },
+            {
+              "displayName": "Attacks",
+              "value": 61
+            },
+            {
+              "displayName": "Free Kicks",
+              "value": 11
+            },
+            {
+              "displayName": "Expected Assists",
+              "value": 0.89
+            },
+            {
+              "displayName": "Successful Crosses",
+              "value": 2
+            },
+            {
+              "displayName": "Crosses",
+              "value": 5
+            },
+            {
+              "displayName": "Passes Own Half",
+              "value": 192
+            },
+            {
+              "displayName": "Passes Opposition Half",
+              "value": 182
+            },
+            {
+              "displayName": "Successful Long Passes",
+              "value": 24
+            },
+            {
+              "displayName": "Long Passes",
+              "value": 61
+            },
+            {
+              "displayName": "Throw-Ins",
+              "value": 17
+            },
+            {
+              "displayName": "Key Passes",
+              "value": 6
+            },
+            {
+              "displayName": "Passes Into Final Third",
+              "value": 43
+            },
+            {
+              "displayName": "Backward Passes",
+              "value": 50
+            },
+            {
+              "displayName": "Goal Kicks",
+              "value": 12
+            },
+            {
+              "displayName": "Interceptions",
+              "value": 14
+            },
+            {
+              "displayName": "Successful Tackles",
+              "value": 9
+            },
+            {
+              "displayName": "Tackles",
+              "value": 19
+            },
+            {
+              "displayName": "Clearances",
+              "value": 38
+            },
+            {
+              "displayName": "Successful Aerial Duels",
+              "value": 10
+            },
+            {
+              "displayName": "Aerial Duels",
+              "value": 21
+            },
+            {
+              "displayName": "Successful Dribbles",
+              "value": 6
+            },
+            {
+              "displayName": "Dribbles",
+              "value": 12
+            },
+            {
+              "displayName": "Shots accuracy",
+              "value": 0.44
+            },
+            {
+              "displayName": "Failed passes",
+              "value": 77
+            },
+            {
+              "displayName": "Possession",
+              "value": 0.36
+            },
+            {
+              "displayName": "Shots on target",
+              "value": 4
+            },
+            {
+              "displayName": "Corners",
+              "value": 0
+            },
+            {
+              "displayName": "Offsides",
+              "value": 3
+            },
+            {
+              "displayName": "Successful passes",
+              "value": 292
+            },
+            {
+              "displayName": "Red cards",
+              "value": 0
+            },
+            {
+              "displayName": "Shots off target",
+              "value": 4
+            },
+            {
+              "displayName": "Blocked shots",
+              "value": 1
+            },
+            {
+              "displayName": "Shots within penalty area",
+              "value": 7
+            },
+            {
+              "displayName": "Total passes",
+              "value": 369
+            },
+            {
+              "displayName": "Goalkeeper saves",
+              "value": 7
+            },
+            {
+              "displayName": "Fouls",
+              "value": 10
+            },
+            {
+              "displayName": "Yellow cards",
+              "value": 2
+            },
+            {
+              "displayName": "Shots outside penalty area",
+              "value": 2
+            }
+          ]
+        },
+        "awayTeam": {
+          "teamId": 66,
+          "statistics": [
+            {
+              "displayName": "Expected Goals",
+              "value": 2.78
+            },
+            {
+              "displayName": "Big Chances Created",
+              "value": 2
+            },
+            {
+              "displayName": "Attacks",
+              "value": 97
+            },
+            {
+              "displayName": "Free Kicks",
+              "value": 10
+            },
+            {
+              "displayName": "Expected Assists",
+              "value": 1.73
+            },
+            {
+              "displayName": "Successful Crosses",
+              "value": 7
+            },
+            {
+              "displayName": "Crosses",
+              "value": 27
+            },
+            {
+              "displayName": "Passes Own Half",
+              "value": 253
+            },
+            {
+              "displayName": "Passes Opposition Half",
+              "value": 420
+            },
+            {
+              "displayName": "Successful Long Passes",
+              "value": 19
+            },
+            {
+              "displayName": "Long Passes",
+              "value": 38
+            },
+            {
+              "displayName": "Throw-Ins",
+              "value": 19
+            },
+            {
+              "displayName": "Key Passes",
+              "value": 23
+            },
+            {
+              "displayName": "Passes Into Final Third",
+              "value": 154
+            },
+            {
+              "displayName": "Backward Passes",
+              "value": 103
+            },
+            {
+              "displayName": "Goal Kicks",
+              "value": 6
+            },
+            {
+              "displayName": "Interceptions",
+              "value": 2
+            },
+            {
+              "displayName": "Successful Tackles",
+              "value": 10
+            },
+            {
+              "displayName": "Tackles",
+              "value": 11
+            },
+            {
+              "displayName": "Clearances",
+              "value": 16
+            },
+            {
+              "displayName": "Successful Aerial Duels",
+              "value": 11
+            },
+            {
+              "displayName": "Aerial Duels",
+              "value": 21
+            },
+            {
+              "displayName": "Successful Dribbles",
+              "value": 11
+            },
+            {
+              "displayName": "Dribbles",
+              "value": 20
+            },
+            {
+              "displayName": "Shots accuracy",
+              "value": 0.32
+            },
+            {
+              "displayName": "Failed passes",
+              "value": 84
+            },
+            {
+              "displayName": "Possession",
+              "value": 0.64
+            },
+            {
+              "displayName": "Shots on target",
+              "value": 8
+            },
+            {
+              "displayName": "Corners",
+              "value": 10
+            },
+            {
+              "displayName": "Offsides",
+              "value": 1
+            },
+            {
+              "displayName": "Successful passes",
+              "value": 562
+            },
+            {
+              "displayName": "Red cards",
+              "value": 0
+            },
+            {
+              "displayName": "Shots off target",
+              "value": 10
+            },
+            {
+              "displayName": "Blocked shots",
+              "value": 7
+            },
+            {
+              "displayName": "Shots within penalty area",
+              "value": 19
+            },
+            {
+              "displayName": "Total passes",
+              "value": 646
+            },
+            {
+              "displayName": "Goalkeeper saves",
+              "value": 2
+            },
+            {
+              "displayName": "Fouls",
+              "value": 11
+            },
+            {
+              "displayName": "Yellow cards",
+              "value": 1
+            },
+            {
+              "displayName": "Shots outside penalty area",
+              "value": 6
+            }
+          ]
+        }
+      }
+    },
+    "560685": {
+      "matchId": 560685,
+      "homeTeam": {
+        "teamId": 397,
+        "formation": "4-2-3-1",
+        "startXI": [
+          [
+            {
+              "name": "B. Verbruggen",
+              "number": 1,
+              "position": "Goalkeeper",
+              "id": 20778492
+            }
+          ],
+          [
+            {
+              "name": "O. Boscagli",
+              "number": 21,
+              "position": "Defender",
+              "id": 3567914
+            },
+            {
+              "name": "P. Struijk",
+              "number": 4,
+              "position": "Defender",
+              "id": 10304637
+            },
+            {
+              "name": "L. Vušković",
+              "number": 44,
+              "position": "Defender",
+              "id": 62391035
+            },
+            {
+              "name": "F. Kadıoğlu",
+              "number": 24,
+              "position": "Defender",
+              "id": 219275
+            }
+          ],
+          [
+            {
+              "name": "M. Wieffer",
+              "number": 27,
+              "position": "Midfielder",
+              "id": 14972027
+            },
+            {
+              "name": "P. Groß",
+              "number": 13,
+              "position": "Midfielder",
+              "id": 3054324
+            }
+          ],
+          [
+            {
+              "name": "M. De Cuyper",
+              "number": 29,
+              "position": "Midfielder",
+              "id": 26083281
+            },
+            {
+              "name": "J. Hinshelwood",
+              "number": 8,
+              "position": "Midfielder",
+              "id": 49222684
+            },
+            {
+              "name": "D. Gómez",
+              "number": 25,
+              "position": "Midfielder",
+              "id": 44817724
+            }
+          ],
+          [
+            {
+              "name": "C. Kostoulas",
+              "number": 19,
+              "position": "Forward",
+              "id": 63189756
+            }
+          ]
+        ],
+        "substitutes": [
+          {
+            "name": "J. Steele",
+            "number": 23,
+            "position": "Goalkeeper",
+            "id": 3052714
+          },
+          {
+            "name": "J. Hadjam",
+            "number": 3,
+            "position": "Defender",
+            "id": 43717933
+          },
+          {
+            "name": "M. Svoboda",
+            "number": 30,
+            "position": "Defender",
+            "id": 1141644
+          },
+          {
+            "name": "Costinha",
+            "number": 20,
+            "position": "Defender",
+            "id": 32850111
+          },
+          {
+            "name": "M. O'Riley",
+            "number": 33,
+            "position": "Midfielder",
+            "id": 3063984
+          },
+          {
+            "name": "Y. Minteh",
+            "number": 11,
+            "position": "Forward",
+            "id": 61773439
+          },
+          {
+            "name": "O. Azeez",
+            "number": 39,
+            "position": "Forward",
+            "id": 45504711
+          },
+          {
+            "name": "Y. Ayari",
+            "number": 26,
+            "position": "Midfielder",
+            "id": 42797174
+          },
+          {
+            "name": "G. Rutter",
+            "number": 10,
+            "position": "Forward",
+            "id": 14585144
+          }
+        ]
+      },
+      "awayTeam": {
+        "teamId": 62,
+        "formation": "4-2-3-1",
+        "startXI": [
+          [
+            {
+              "name": "J. Pickford",
+              "number": 1,
+              "position": "Goalkeeper",
+              "id": 472206
+            }
+          ],
+          [
+            {
+              "name": "V. Mykolenko",
+              "number": 16,
+              "position": "Defender",
+              "id": 348719
+            },
+            {
+              "name": "J. Branthwaite",
+              "number": 4,
+              "position": "Defender",
+              "id": 2843575
+            },
+            {
+              "name": "J. Tarkowski",
+              "number": 6,
+              "position": "Defender",
+              "id": 472850
+            },
+            {
+              "name": "M. Röhl",
+              "number": 34,
+              "position": "Defender",
+              "id": 32659648
+            }
+          ],
+          [
+            {
+              "name": "J. Garner",
+              "number": 37,
+              "position": "Midfielder",
+              "id": 144249
+            },
+            {
+              "name": "H. Hackney",
+              "number": 30,
+              "position": "Midfielder",
+              "id": 28929439
+            }
+          ],
+          [
+            {
+              "name": "J. Grealish",
+              "number": 10,
+              "position": "Midfielder",
+              "id": 3089261
+            },
+            {
+              "name": "K. Dewsbury-Hall",
+              "number": 8,
+              "position": "Midfielder",
+              "id": 23844093
+            },
+            {
+              "name": "T. Dibling",
+              "number": 20,
+              "position": "Midfielder",
+              "id": 48995191
+            }
+          ],
+          [
+            {
+              "name": "T. Barry",
+              "number": 11,
+              "position": "Forward",
+              "id": 55333278
+            }
+          ]
+        ],
+        "substitutes": [
+          {
+            "name": "M. Travers",
+            "number": 12,
+            "position": "Goalkeeper",
+            "id": 3036614
+          },
+          {
+            "name": "A. Maitland-Niles",
+            "number": 2,
+            "position": "Midfielder",
+            "id": 234570
+          },
+          {
+            "name": "M. Keane",
+            "number": 5,
+            "position": "Defender",
+            "id": 472528
+          },
+          {
+            "name": "J. O'Brien",
+            "number": 15,
+            "position": "Defender",
+            "id": 43492533
+          },
+          {
+            "name": "C. Alcaraz",
+            "number": 24,
+            "position": "Midfielder",
+            "id": 31555027
+          },
+          {
+            "name": "H. Armstrong",
+            "number": 45,
+            "position": "Midfielder",
+            "id": 65263114
+          },
+          {
+            "name": "Tyrique George",
+            "number": 19,
+            "position": "Forward",
+            "id": 53780111
+          },
+          {
+            "name": "B. Graham",
+            "number": 58,
+            "position": "Forward",
+            "id": 66498628
+          },
+          {
+            "name": "B. Johnson",
+            "number": 22,
+            "position": "Forward",
+            "id": 20883625
+          }
+        ]
+      },
+      "events": [
+        {
+          "minute": "18",
+          "type": "VAR Goal Cancelled",
+          "teamId": 397,
+          "player": "Jack Hinshelwood",
+          "assist": null,
+          "substitutedFor": null
+        },
+        {
+          "minute": "21",
+          "type": "Goal",
+          "teamId": 397,
+          "player": "Pascal Groß",
+          "assist": "Diego Gomez",
+          "substitutedFor": null
+        },
+        {
+          "minute": "39",
+          "type": "Yellow Card",
+          "teamId": 397,
+          "player": "Pascal Struijk",
+          "assist": null,
+          "substitutedFor": null
+        },
+        {
+          "minute": "40",
+          "type": "Yellow Card",
+          "teamId": 62,
+          "player": "Jack Grealish",
+          "assist": null,
+          "substitutedFor": null
+        },
+        {
+          "minute": "59",
+          "type": "Yellow Card",
+          "teamId": 397,
+          "player": "Mats Wieffer",
+          "assist": null,
+          "substitutedFor": null
+        },
+        {
+          "minute": "61",
+          "type": "Goal",
+          "teamId": 397,
+          "player": "Charalampos Kostoulas",
+          "assist": "Diego Gomez",
+          "substitutedFor": null
+        },
+        {
+          "minute": "63",
+          "type": "Substitution",
+          "teamId": 62,
+          "player": "Jack Grealish",
+          "assist": null,
+          "substitutedFor": "Tyrique George"
+        },
+        {
+          "minute": "63",
+          "type": "Substitution",
+          "teamId": 62,
+          "player": "Hayden Hackney",
+          "assist": null,
+          "substitutedFor": "Harrison Armstrong"
+        },
+        {
+          "minute": "63",
+          "type": "Substitution",
+          "teamId": 62,
+          "player": "Thierno Barry",
+          "assist": null,
+          "substitutedFor": "Charly Alcaraz"
+        },
+        {
+          "minute": "72",
+          "type": "Goal",
+          "teamId": 62,
+          "player": "Tyler Dibling",
+          "assist": "Merlin Röhl",
+          "substitutedFor": null
+        },
+        {
+          "minute": "73",
+          "type": "Substitution",
+          "teamId": 397,
+          "player": "Charalampos Kostoulas",
+          "assist": null,
+          "substitutedFor": "Georginio Rutter"
+        },
+        {
+          "minute": "73",
+          "type": "Substitution",
+          "teamId": 397,
+          "player": "Jack Hinshelwood",
+          "assist": null,
+          "substitutedFor": "Yasin Ayari"
+        },
+        {
+          "minute": "80",
+          "type": "Substitution",
+          "teamId": 397,
+          "player": "Ferdi Kadıoğlu",
+          "assist": null,
+          "substitutedFor": "Costinha"
+        },
+        {
+          "minute": "81",
+          "type": "Substitution",
+          "teamId": 397,
+          "player": "Olivier Boscagli",
+          "assist": null,
+          "substitutedFor": "Jaouen Hadjam"
+        },
+        {
+          "minute": "88",
+          "type": "Substitution",
+          "teamId": 62,
+          "player": "Merlin Röhl",
+          "assist": null,
+          "substitutedFor": "Brennan Johnson"
+        },
+        {
+          "minute": "90+2",
+          "type": "Yellow Card",
+          "teamId": 62,
+          "player": "Charly Alcaraz",
+          "assist": null,
+          "substitutedFor": null
+        },
+        {
+          "minute": "90+3",
+          "type": "Substitution",
+          "teamId": 397,
+          "player": "Diego Gomez",
+          "assist": null,
+          "substitutedFor": "Michael Svoboda"
+        },
+        {
+          "minute": "90+4",
+          "type": "Yellow Card",
+          "teamId": 62,
+          "player": "David William Moyes",
+          "assist": null,
+          "substitutedFor": null
+        }
+      ],
+      "statistics": {
+        "homeTeam": {
+          "teamId": 397,
+          "statistics": [
+            {
+              "displayName": "Expected Goals",
+              "value": 1.84
+            },
+            {
+              "displayName": "Big Chances Created",
+              "value": 2
+            },
+            {
+              "displayName": "Attacks",
+              "value": 86
+            },
+            {
+              "displayName": "Free Kicks",
+              "value": 8
+            },
+            {
+              "displayName": "Expected Assists",
+              "value": 1.2
+            },
+            {
+              "displayName": "Successful Crosses",
+              "value": 4
+            },
+            {
+              "displayName": "Crosses",
+              "value": 19
+            },
+            {
+              "displayName": "Passes Own Half",
+              "value": 187
+            },
+            {
+              "displayName": "Passes Opposition Half",
+              "value": 252
+            },
+            {
+              "displayName": "Successful Long Passes",
+              "value": 24
+            },
+            {
+              "displayName": "Long Passes",
+              "value": 65
+            },
+            {
+              "displayName": "Throw-Ins",
+              "value": 19
+            },
+            {
+              "displayName": "Key Passes",
+              "value": 12
+            },
+            {
+              "displayName": "Passes Into Final Third",
+              "value": 89
+            },
+            {
+              "displayName": "Backward Passes",
+              "value": 62
+            },
+            {
+              "displayName": "Goal Kicks",
+              "value": 4
+            },
+            {
+              "displayName": "Interceptions",
+              "value": 9
+            },
+            {
+              "displayName": "Successful Tackles",
+              "value": 9
+            },
+            {
+              "displayName": "Tackles",
+              "value": 18
+            },
+            {
+              "displayName": "Clearances",
+              "value": 51
+            },
+            {
+              "displayName": "Successful Aerial Duels",
+              "value": 23
+            },
+            {
+              "displayName": "Aerial Duels",
+              "value": 38
+            },
+            {
+              "displayName": "Successful Dribbles",
+              "value": 5
+            },
+            {
+              "displayName": "Dribbles",
+              "value": 11
+            },
+            {
+              "displayName": "Shots accuracy",
+              "value": 0.33
+            },
+            {
+              "displayName": "Failed passes",
+              "value": 93
+            },
+            {
+              "displayName": "Possession",
+              "value": 0.46
+            },
+            {
+              "displayName": "Shots on target",
+              "value": 6
+            },
+            {
+              "displayName": "Corners",
+              "value": 1
+            },
+            {
+              "displayName": "Offsides",
+              "value": 1
+            },
+            {
+              "displayName": "Successful passes",
+              "value": 327
+            },
+            {
+              "displayName": "Red cards",
+              "value": 0
+            },
+            {
+              "displayName": "Shots off target",
+              "value": 8
+            },
+            {
+              "displayName": "Blocked shots",
+              "value": 4
+            },
+            {
+              "displayName": "Shots within penalty area",
+              "value": 14
+            },
+            {
+              "displayName": "Total passes",
+              "value": 420
+            },
+            {
+              "displayName": "Goalkeeper saves",
+              "value": 1
+            },
+            {
+              "displayName": "Fouls",
+              "value": 12
+            },
+            {
+              "displayName": "Yellow cards",
+              "value": 2
+            },
+            {
+              "displayName": "Shots outside penalty area",
+              "value": 4
+            }
+          ]
+        },
+        "awayTeam": {
+          "teamId": 62,
+          "statistics": [
+            {
+              "displayName": "Expected Goals",
+              "value": 0.76
+            },
+            {
+              "displayName": "Big Chances Created",
+              "value": 1
+            },
+            {
+              "displayName": "Attacks",
+              "value": 122
+            },
+            {
+              "displayName": "Free Kicks",
+              "value": 12
+            },
+            {
+              "displayName": "Expected Assists",
+              "value": 0.43
+            },
+            {
+              "displayName": "Successful Crosses",
+              "value": 5
+            },
+            {
+              "displayName": "Crosses",
+              "value": 25
+            },
+            {
+              "displayName": "Passes Own Half",
+              "value": 197
+            },
+            {
+              "displayName": "Passes Opposition Half",
+              "value": 322
+            },
+            {
+              "displayName": "Successful Long Passes",
+              "value": 25
+            },
+            {
+              "displayName": "Long Passes",
+              "value": 76
+            },
+            {
+              "displayName": "Throw-Ins",
+              "value": 28
+            },
+            {
+              "displayName": "Key Passes",
+              "value": 9
+            },
+            {
+              "displayName": "Passes Into Final Third",
+              "value": 104
+            },
+            {
+              "displayName": "Backward Passes",
+              "value": 92
+            },
+            {
+              "displayName": "Goal Kicks",
+              "value": 8
+            },
+            {
+              "displayName": "Interceptions",
+              "value": 17
+            },
+            {
+              "displayName": "Successful Tackles",
+              "value": 6
+            },
+            {
+              "displayName": "Tackles",
+              "value": 9
+            },
+            {
+              "displayName": "Clearances",
+              "value": 17
+            },
+            {
+              "displayName": "Successful Aerial Duels",
+              "value": 15
+            },
+            {
+              "displayName": "Aerial Duels",
+              "value": 38
+            },
+            {
+              "displayName": "Successful Dribbles",
+              "value": 9
+            },
+            {
+              "displayName": "Dribbles",
+              "value": 22
+            },
+            {
+              "displayName": "Shots accuracy",
+              "value": 0.23
+            },
+            {
+              "displayName": "Failed passes",
+              "value": 106
+            },
+            {
+              "displayName": "Possession",
+              "value": 0.54
+            },
+            {
+              "displayName": "Shots on target",
+              "value": 3
+            },
+            {
+              "displayName": "Corners",
+              "value": 6
+            },
+            {
+              "displayName": "Offsides",
+              "value": 1
+            },
+            {
+              "displayName": "Successful passes",
+              "value": 388
+            },
+            {
+              "displayName": "Red cards",
+              "value": 0
+            },
+            {
+              "displayName": "Shots off target",
+              "value": 2
+            },
+            {
+              "displayName": "Blocked shots",
+              "value": 8
+            },
+            {
+              "displayName": "Shots within penalty area",
+              "value": 5
+            },
+            {
+              "displayName": "Total passes",
+              "value": 494
+            },
+            {
+              "displayName": "Goalkeeper saves",
+              "value": 4
+            },
+            {
+              "displayName": "Fouls",
+              "value": 9
+            },
+            {
+              "displayName": "Yellow cards",
+              "value": 2
+            },
+            {
+              "displayName": "Shots outside penalty area",
+              "value": 8
+            }
+          ]
+        }
+      }
+    },
     "560686": {
       "matchId": 560686,
       "homeTeam": {
@@ -103422,6 +105629,1528 @@
             {
               "displayName": "Shots outside penalty area",
               "value": 4
+            }
+          ]
+        }
+      }
+    },
+    "560687": {
+      "matchId": 560687,
+      "homeTeam": {
+        "teamId": 1076,
+        "formation": "3-4-2-1",
+        "startXI": [
+          [
+            {
+              "name": "C. Rushworth",
+              "number": 19,
+              "position": "Goalkeeper",
+              "id": 44772322
+            }
+          ],
+          [
+            {
+              "name": "S. Mfuni",
+              "number": 12,
+              "position": "Defender",
+              "id": 61559792
+            },
+            {
+              "name": "E. Pinnock",
+              "number": 2,
+              "position": "Defender",
+              "id": 3186183
+            },
+            {
+              "name": "B. Thomas",
+              "number": 4,
+              "position": "Defender",
+              "id": 42574511
+            }
+          ],
+          [
+            {
+              "name": "J. Dasilva",
+              "number": 3,
+              "position": "Midfielder",
+              "id": 3101014
+            },
+            {
+              "name": "G. Hamer",
+              "number": 38,
+              "position": "Midfielder",
+              "id": 5945723
+            },
+            {
+              "name": "V. Torp",
+              "number": 29,
+              "position": "Midfielder",
+              "id": 2583560
+            },
+            {
+              "name": "M. van Ewijk",
+              "number": 27,
+              "position": "Midfielder",
+              "id": 6111875
+            }
+          ],
+          [
+            {
+              "name": "J. Rudoni",
+              "number": 5,
+              "position": "Midfielder",
+              "id": 3280046
+            },
+            {
+              "name": "T. Sakamoto",
+              "number": 7,
+              "position": "Midfielder",
+              "id": 5387536
+            }
+          ],
+          [
+            {
+              "name": "B. Thomas-Asante",
+              "number": 23,
+              "position": "Forward",
+              "id": 13216644
+            }
+          ]
+        ],
+        "substitutes": [
+          {
+            "name": "Y. Gboho",
+            "number": 34,
+            "position": "Forward",
+            "id": 13544762
+          },
+          {
+            "name": "M. Grimes",
+            "number": 6,
+            "position": "Midfielder",
+            "id": 3111962
+          },
+          {
+            "name": "A. Amenda",
+            "number": 24,
+            "position": "Defender",
+            "id": 26148808
+          },
+          {
+            "name": "J. Latibeaudiere",
+            "number": 22,
+            "position": "Defender",
+            "id": 23431772
+          },
+          {
+            "name": "D. Bentley",
+            "number": 25,
+            "position": "Goalkeeper",
+            "id": 3114055
+          },
+          {
+            "name": "S. Cherif",
+            "number": 49,
+            "position": "Forward",
+            "id": 67922029
+          },
+          {
+            "name": "Caleb Marfo Yirenkyi",
+            "number": 8,
+            "position": "Midfielder",
+            "id": 76567729
+          },
+          {
+            "name": "E. Mason-Clark",
+            "number": 10,
+            "position": "Midfielder",
+            "id": 2963198
+          },
+          {
+            "name": "F. Onyeka",
+            "number": 16,
+            "position": "Midfielder",
+            "id": 2543793
+          }
+        ]
+      },
+      "awayTeam": {
+        "teamId": 58,
+        "formation": "4-2-3-1",
+        "startXI": [
+          [
+            {
+              "name": "Z. Suzuki",
+              "number": 1,
+              "position": "Goalkeeper",
+              "id": 32132212
+            }
+          ],
+          [
+            {
+              "name": "I. Maatsen",
+              "number": 22,
+              "position": "Defender",
+              "id": 22349530
+            },
+            {
+              "name": "T. Mings",
+              "number": 5,
+              "position": "Defender",
+              "id": 3087973
+            },
+            {
+              "name": "V. Lindelöf",
+              "number": 3,
+              "position": "Defender",
+              "id": 143283
+            },
+            {
+              "name": "T. Harwood-Bellis",
+              "number": 4,
+              "position": "Defender",
+              "id": 23301523
+            }
+          ],
+          [
+            {
+              "name": "L. Goretzka",
+              "number": 27,
+              "position": "Midfielder",
+              "id": 82425
+            },
+            {
+              "name": "B. Kamara",
+              "number": 8,
+              "position": "Midfielder",
+              "id": 306698
+            }
+          ],
+          [
+            {
+              "name": "I. Mbaye",
+              "number": 19,
+              "position": "Midfielder",
+              "id": 71846243
+            },
+            {
+              "name": "J. Manzambi",
+              "number": 44,
+              "position": "Midfielder",
+              "id": 65405438
+            },
+            {
+              "name": "J.  McGinn",
+              "number": 7,
+              "position": "Midfielder",
+              "id": 3089905
+            }
+          ],
+          [
+            {
+              "name": "N. Jackson",
+              "number": 11,
+              "position": "Forward",
+              "id": 45572492
+            }
+          ]
+        ],
+        "substitutes": [
+          {
+            "name": "M. Cash",
+            "number": 2,
+            "position": "Defender",
+            "id": 3107132
+          },
+          {
+            "name": "Pau Torres",
+            "number": 14,
+            "position": "Defender",
+            "id": 7537369
+          },
+          {
+            "name": "A. Wan-Bissaka",
+            "number": 29,
+            "position": "Defender",
+            "id": 3034360
+          },
+          {
+            "name": "R. Barkley",
+            "number": 6,
+            "position": "Midfielder",
+            "id": 368361
+          },
+          {
+            "name": "E. Buendía",
+            "number": 10,
+            "position": "Midfielder",
+            "id": 3070585
+          },
+          {
+            "name": "João Gomes",
+            "number": 35,
+            "position": "Midfielder",
+            "id": 31411737
+          },
+          {
+            "name": "Alysson Edward",
+            "number": 47,
+            "position": "Forward",
+            "id": 74704798
+          },
+          {
+            "name": "M. Bizot",
+            "number": 40,
+            "position": "Goalkeeper",
+            "id": 5937512
+          },
+          {
+            "name": "Brian Madjo",
+            "number": 39,
+            "position": "Forward",
+            "id": 82837713
+          }
+        ]
+      },
+      "events": [
+        {
+          "minute": "7",
+          "type": "Substitution",
+          "teamId": 58,
+          "player": "Leon Goretzka",
+          "assist": null,
+          "substitutedFor": "João Gomes"
+        },
+        {
+          "minute": "13",
+          "type": "Goal",
+          "teamId": 58,
+          "player": "Nicolas Jackson",
+          "assist": "John McGinn",
+          "substitutedFor": null
+        },
+        {
+          "minute": "18",
+          "type": "Goal",
+          "teamId": 58,
+          "player": "Johan Manzambi",
+          "assist": null,
+          "substitutedFor": null
+        },
+        {
+          "minute": "33",
+          "type": "VAR Goal Cancelled",
+          "teamId": 58,
+          "player": "Ibrahim Mbaye",
+          "assist": null,
+          "substitutedFor": null
+        },
+        {
+          "minute": "40",
+          "type": "Yellow Card",
+          "teamId": 1076,
+          "player": "Milan van Ewijk",
+          "assist": null,
+          "substitutedFor": null
+        },
+        {
+          "minute": "49",
+          "type": "Goal",
+          "teamId": 58,
+          "player": "Nicolas Jackson",
+          "assist": "Johan Manzambi",
+          "substitutedFor": null
+        },
+        {
+          "minute": "51",
+          "type": "Yellow Card",
+          "teamId": 58,
+          "player": "Johan Manzambi",
+          "assist": null,
+          "substitutedFor": null
+        },
+        {
+          "minute": "52",
+          "type": "Yellow Card",
+          "teamId": 58,
+          "player": "Victor Lindelöf",
+          "assist": null,
+          "substitutedFor": null
+        },
+        {
+          "minute": "56",
+          "type": "Substitution",
+          "teamId": 58,
+          "player": "Johan Manzambi",
+          "assist": null,
+          "substitutedFor": "Emiliano Buendía"
+        },
+        {
+          "minute": "57",
+          "type": "Substitution",
+          "teamId": 58,
+          "player": "Victor Lindelöf",
+          "assist": null,
+          "substitutedFor": "Matty Cash"
+        },
+        {
+          "minute": "65",
+          "type": "Substitution",
+          "teamId": 1076,
+          "player": "Jay Dasilva",
+          "assist": null,
+          "substitutedFor": "Ephron Mason-Clark"
+        },
+        {
+          "minute": "68",
+          "type": "Yellow Card",
+          "teamId": 1076,
+          "player": "Gustavo Hamer",
+          "assist": null,
+          "substitutedFor": null
+        },
+        {
+          "minute": "73",
+          "type": "Substitution",
+          "teamId": 1076,
+          "player": "Brandon Thomas-Asante",
+          "assist": null,
+          "substitutedFor": "Sidiki Cherif"
+        },
+        {
+          "minute": "73",
+          "type": "Substitution",
+          "teamId": 1076,
+          "player": "Victor Torp",
+          "assist": null,
+          "substitutedFor": "Caleb Yirenkyi"
+        },
+        {
+          "minute": "73",
+          "type": "Substitution",
+          "teamId": 1076,
+          "player": "Tatsuhiro Sakamoto",
+          "assist": null,
+          "substitutedFor": "Yann Gboho"
+        },
+        {
+          "minute": "75",
+          "type": "Substitution",
+          "teamId": 58,
+          "player": "Ibrahim Mbaye",
+          "assist": null,
+          "substitutedFor": " Alysson Edward Franco da Rocha"
+        },
+        {
+          "minute": "75",
+          "type": "Substitution",
+          "teamId": 58,
+          "player": "Tyrone Mings",
+          "assist": null,
+          "substitutedFor": "Pau Torres"
+        },
+        {
+          "minute": "78",
+          "type": "Goal",
+          "teamId": 58,
+          "player": " Alysson Edward Franco da Rocha",
+          "assist": null,
+          "substitutedFor": null
+        },
+        {
+          "minute": "80",
+          "type": "Goal",
+          "teamId": 58,
+          "player": " Alysson Edward Franco da Rocha",
+          "assist": null,
+          "substitutedFor": null
+        },
+        {
+          "minute": "89",
+          "type": "Goal",
+          "teamId": 58,
+          "player": "Nicolas Jackson",
+          "assist": "Emiliano Buendía",
+          "substitutedFor": null
+        }
+      ],
+      "statistics": {
+        "homeTeam": {
+          "teamId": 1076,
+          "statistics": [
+            {
+              "displayName": "Expected Goals",
+              "value": 1
+            },
+            {
+              "displayName": "Big Chances Created",
+              "value": 2
+            },
+            {
+              "displayName": "Attacks",
+              "value": 85
+            },
+            {
+              "displayName": "Free Kicks",
+              "value": 9
+            },
+            {
+              "displayName": "Expected Assists",
+              "value": 0.45
+            },
+            {
+              "displayName": "Successful Crosses",
+              "value": 3
+            },
+            {
+              "displayName": "Crosses",
+              "value": 22
+            },
+            {
+              "displayName": "Passes Own Half",
+              "value": 190
+            },
+            {
+              "displayName": "Passes Opposition Half",
+              "value": 249
+            },
+            {
+              "displayName": "Successful Long Passes",
+              "value": 20
+            },
+            {
+              "displayName": "Long Passes",
+              "value": 57
+            },
+            {
+              "displayName": "Throw-Ins",
+              "value": 19
+            },
+            {
+              "displayName": "Key Passes",
+              "value": 10
+            },
+            {
+              "displayName": "Passes Into Final Third",
+              "value": 65
+            },
+            {
+              "displayName": "Backward Passes",
+              "value": 73
+            },
+            {
+              "displayName": "Goal Kicks",
+              "value": 3
+            },
+            {
+              "displayName": "Interceptions",
+              "value": 12
+            },
+            {
+              "displayName": "Successful Tackles",
+              "value": 9
+            },
+            {
+              "displayName": "Tackles",
+              "value": 14
+            },
+            {
+              "displayName": "Clearances",
+              "value": 21
+            },
+            {
+              "displayName": "Successful Aerial Duels",
+              "value": 15
+            },
+            {
+              "displayName": "Aerial Duels",
+              "value": 38
+            },
+            {
+              "displayName": "Successful Dribbles",
+              "value": 4
+            },
+            {
+              "displayName": "Dribbles",
+              "value": 13
+            },
+            {
+              "displayName": "Shots accuracy",
+              "value": 0
+            },
+            {
+              "displayName": "Failed passes",
+              "value": 88
+            },
+            {
+              "displayName": "Possession",
+              "value": 0.54
+            },
+            {
+              "displayName": "Shots on target",
+              "value": 0
+            },
+            {
+              "displayName": "Corners",
+              "value": 4
+            },
+            {
+              "displayName": "Offsides",
+              "value": 5
+            },
+            {
+              "displayName": "Successful passes",
+              "value": 329
+            },
+            {
+              "displayName": "Red cards",
+              "value": 0
+            },
+            {
+              "displayName": "Shots off target",
+              "value": 10
+            },
+            {
+              "displayName": "Blocked shots",
+              "value": 4
+            },
+            {
+              "displayName": "Shots within penalty area",
+              "value": 8
+            },
+            {
+              "displayName": "Total passes",
+              "value": 417
+            },
+            {
+              "displayName": "Goalkeeper saves",
+              "value": 2
+            },
+            {
+              "displayName": "Fouls",
+              "value": 11
+            },
+            {
+              "displayName": "Yellow cards",
+              "value": 2
+            },
+            {
+              "displayName": "Shots outside penalty area",
+              "value": 6
+            }
+          ]
+        },
+        "awayTeam": {
+          "teamId": 58,
+          "statistics": [
+            {
+              "displayName": "Expected Goals",
+              "value": 3.39
+            },
+            {
+              "displayName": "Big Chances Created",
+              "value": 5
+            },
+            {
+              "displayName": "Attacks",
+              "value": 68
+            },
+            {
+              "displayName": "Free Kicks",
+              "value": 10
+            },
+            {
+              "displayName": "Expected Assists",
+              "value": 2.27
+            },
+            {
+              "displayName": "Successful Crosses",
+              "value": 2
+            },
+            {
+              "displayName": "Crosses",
+              "value": 7
+            },
+            {
+              "displayName": "Passes Own Half",
+              "value": 206
+            },
+            {
+              "displayName": "Passes Opposition Half",
+              "value": 175
+            },
+            {
+              "displayName": "Successful Long Passes",
+              "value": 18
+            },
+            {
+              "displayName": "Long Passes",
+              "value": 56
+            },
+            {
+              "displayName": "Throw-Ins",
+              "value": 14
+            },
+            {
+              "displayName": "Key Passes",
+              "value": 9
+            },
+            {
+              "displayName": "Passes Into Final Third",
+              "value": 54
+            },
+            {
+              "displayName": "Backward Passes",
+              "value": 70
+            },
+            {
+              "displayName": "Goal Kicks",
+              "value": 12
+            },
+            {
+              "displayName": "Interceptions",
+              "value": 5
+            },
+            {
+              "displayName": "Successful Tackles",
+              "value": 11
+            },
+            {
+              "displayName": "Tackles",
+              "value": 17
+            },
+            {
+              "displayName": "Clearances",
+              "value": 41
+            },
+            {
+              "displayName": "Successful Aerial Duels",
+              "value": 23
+            },
+            {
+              "displayName": "Aerial Duels",
+              "value": 38
+            },
+            {
+              "displayName": "Successful Dribbles",
+              "value": 7
+            },
+            {
+              "displayName": "Dribbles",
+              "value": 15
+            },
+            {
+              "displayName": "Shots accuracy",
+              "value": 0.47
+            },
+            {
+              "displayName": "Failed passes",
+              "value": 94
+            },
+            {
+              "displayName": "Possession",
+              "value": 0.46
+            },
+            {
+              "displayName": "Shots on target",
+              "value": 8
+            },
+            {
+              "displayName": "Corners",
+              "value": 6
+            },
+            {
+              "displayName": "Offsides",
+              "value": 5
+            },
+            {
+              "displayName": "Successful passes",
+              "value": 280
+            },
+            {
+              "displayName": "Red cards",
+              "value": 0
+            },
+            {
+              "displayName": "Shots off target",
+              "value": 2
+            },
+            {
+              "displayName": "Blocked shots",
+              "value": 7
+            },
+            {
+              "displayName": "Shots within penalty area",
+              "value": 11
+            },
+            {
+              "displayName": "Total passes",
+              "value": 374
+            },
+            {
+              "displayName": "Goalkeeper saves",
+              "value": 0
+            },
+            {
+              "displayName": "Fouls",
+              "value": 10
+            },
+            {
+              "displayName": "Yellow cards",
+              "value": 2
+            },
+            {
+              "displayName": "Shots outside penalty area",
+              "value": 6
+            }
+          ]
+        }
+      }
+    },
+    "560688": {
+      "matchId": 560688,
+      "homeTeam": {
+        "teamId": 57,
+        "formation": "4-2-3-1",
+        "startXI": [
+          [
+            {
+              "name": "David Raya",
+              "number": 1,
+              "position": "Goalkeeper",
+              "id": 3134019
+            }
+          ],
+          [
+            {
+              "name": "R. Calafiori",
+              "number": 33,
+              "position": "Defender",
+              "id": 25285526
+            },
+            {
+              "name": "Gabriel Magalhães",
+              "number": 6,
+              "position": "Defender",
+              "id": 3578218
+            },
+            {
+              "name": "W. Saliba",
+              "number": 2,
+              "position": "Defender",
+              "id": 3556644
+            },
+            {
+              "name": "B. White",
+              "number": 4,
+              "position": "Defender",
+              "id": 3213553
+            }
+          ],
+          [
+            {
+              "name": "Bruno Guimarães",
+              "number": 39,
+              "position": "Midfielder",
+              "id": 1631889
+            },
+            {
+              "name": "D. Rice",
+              "number": 41,
+              "position": "Midfielder",
+              "id": 473011
+            }
+          ],
+          [
+            {
+              "name": "C. Tzolis",
+              "number": 17,
+              "position": "Midfielder",
+              "id": 26049954
+            },
+            {
+              "name": "M. Ødegaard",
+              "number": 8,
+              "position": "Midfielder",
+              "id": 5977601
+            },
+            {
+              "name": "N. Madueke",
+              "number": 20,
+              "position": "Midfielder",
+              "id": 22012557
+            }
+          ],
+          [
+            {
+              "name": "K. Havertz",
+              "number": 29,
+              "position": "Forward",
+              "id": 157612
+            }
+          ]
+        ],
+        "substitutes": [
+          {
+            "name": "E. Eze",
+            "number": 10,
+            "position": "Midfielder",
+            "id": 3153500
+          },
+          {
+            "name": "Mikel Merino",
+            "number": 23,
+            "position": "Midfielder",
+            "id": 7617225
+          },
+          {
+            "name": "V. Gyökeres",
+            "number": 14,
+            "position": "Forward",
+            "id": 3055773
+          },
+          {
+            "name": "M. Dowman",
+            "number": 56,
+            "position": "Forward",
+            "id": 71169238
+          },
+          {
+            "name": "Kepa",
+            "number": 13,
+            "position": "Goalkeeper",
+            "id": 366107
+          },
+          {
+            "name": "P. Hincapié",
+            "number": 5,
+            "position": "Defender",
+            "id": 20578691
+          },
+          {
+            "name": "J. Timber",
+            "number": 12,
+            "position": "Defender",
+            "id": 6238260
+          },
+          {
+            "name": "E. Konsa",
+            "number": 15,
+            "position": "Defender",
+            "id": 3116148
+          },
+          {
+            "name": "M. Lewis-Skelly",
+            "number": 49,
+            "position": "Defender",
+            "id": 50432599
+          }
+        ]
+      },
+      "awayTeam": {
+        "teamId": 1044,
+        "formation": "4-2-3-1",
+        "startXI": [
+          [
+            {
+              "name": "Đ. Petrović",
+              "number": 1,
+              "position": "Goalkeeper",
+              "id": 19047581
+            }
+          ],
+          [
+            {
+              "name": "A. Truffert",
+              "number": 3,
+              "position": "Defender",
+              "id": 26125141
+            },
+            {
+              "name": "António Silva",
+              "number": 14,
+              "position": "Defender",
+              "id": 53425106
+            },
+            {
+              "name": "J. Hill",
+              "number": 5,
+              "position": "Defender",
+              "id": 3235127
+            },
+            {
+              "name": "A. Smith",
+              "number": 15,
+              "position": "Defender",
+              "id": 3038063
+            }
+          ],
+          [
+            {
+              "name": "A. Scott",
+              "number": 8,
+              "position": "Midfielder",
+              "id": 49081487
+            },
+            {
+              "name": "T. Adams",
+              "number": 12,
+              "position": "Midfielder",
+              "id": 185304
+            }
+          ],
+          [
+            {
+              "name": "M. Tavernier",
+              "number": 16,
+              "position": "Midfielder",
+              "id": 3098599
+            },
+            {
+              "name": "J. Kluivert",
+              "number": 19,
+              "position": "Midfielder",
+              "id": 127666
+            },
+            {
+              "name": "Rayan",
+              "number": 37,
+              "position": "Midfielder",
+              "id": 65656920
+            }
+          ],
+          [
+            {
+              "name": "Evanilson",
+              "number": 9,
+              "position": "Forward",
+              "id": 24609970
+            }
+          ]
+        ],
+        "substitutes": [
+          {
+            "name": "J. Soler",
+            "number": 6,
+            "position": "Defender",
+            "id": 58496767
+          },
+          {
+            "name": "B. Diakité",
+            "number": 18,
+            "position": "Defender",
+            "id": 3564050
+          },
+          {
+            "name": "L. Cook",
+            "number": 4,
+            "position": "Midfielder",
+            "id": 3038546
+          },
+          {
+            "name": "D. Brooks",
+            "number": 7,
+            "position": "Midfielder",
+            "id": 3038224
+          },
+          {
+            "name": "R. Christie",
+            "number": 10,
+            "position": "Midfielder",
+            "id": 181279
+          },
+          {
+            "name": "B. Doak",
+            "number": 11,
+            "position": "Forward",
+            "id": 55315890
+          },
+          {
+            "name": "A. Adli",
+            "number": 21,
+            "position": "Forward",
+            "id": 20878956
+          },
+          {
+            "name": "M. Di Gregorio",
+            "number": 20,
+            "position": "Goalkeeper",
+            "id": 4938024
+          },
+          {
+            "name": "E. Kroupi",
+            "number": 22,
+            "position": "Forward",
+            "id": 59252984
+          }
+        ]
+      },
+      "events": [
+        {
+          "minute": "9",
+          "type": "Penalty",
+          "teamId": 57,
+          "player": "Kai Havertz",
+          "assist": null,
+          "substitutedFor": null
+        },
+        {
+          "minute": "32",
+          "type": "Goal",
+          "teamId": 1044,
+          "player": "James Hill",
+          "assist": "Justin Kluivert",
+          "substitutedFor": null
+        },
+        {
+          "minute": "49",
+          "type": "VAR Penalty",
+          "teamId": 57,
+          "player": "Riccardo Calafiori",
+          "assist": null,
+          "substitutedFor": null
+        },
+        {
+          "minute": "52",
+          "type": "Penalty",
+          "teamId": 57,
+          "player": "Martin Odegaard",
+          "assist": null,
+          "substitutedFor": null
+        },
+        {
+          "minute": "56",
+          "type": "Goal",
+          "teamId": 57,
+          "player": "Bruno Guimarães",
+          "assist": null,
+          "substitutedFor": null
+        },
+        {
+          "minute": "64",
+          "type": "Substitution",
+          "teamId": 1044,
+          "player": "Justin Kluivert",
+          "assist": null,
+          "substitutedFor": "Eli Kroupi"
+        },
+        {
+          "minute": "64",
+          "type": "Substitution",
+          "teamId": 1044,
+          "player": "Adam Smith",
+          "assist": null,
+          "substitutedFor": "Ryan Christie"
+        },
+        {
+          "minute": "71",
+          "type": "Substitution",
+          "teamId": 57,
+          "player": "Riccardo Calafiori",
+          "assist": null,
+          "substitutedFor": "Piero Hincapié"
+        },
+        {
+          "minute": "72",
+          "type": "Substitution",
+          "teamId": 57,
+          "player": "Noni Madueke",
+          "assist": null,
+          "substitutedFor": "Max Dowman"
+        },
+        {
+          "minute": "72",
+          "type": "Substitution",
+          "teamId": 1044,
+          "player": "Marcus Tavernier",
+          "assist": null,
+          "substitutedFor": "David Brooks"
+        },
+        {
+          "minute": "72",
+          "type": "Substitution",
+          "teamId": 1044,
+          "player": "Francisco Evanilson",
+          "assist": null,
+          "substitutedFor": "Amine Adli"
+        },
+        {
+          "minute": "75",
+          "type": "Goal",
+          "teamId": 57,
+          "player": "Martin Odegaard",
+          "assist": "Christos Tzolis",
+          "substitutedFor": null
+        },
+        {
+          "minute": "82",
+          "type": "Substitution",
+          "teamId": 57,
+          "player": "Kai Havertz",
+          "assist": null,
+          "substitutedFor": "Viktor Gyökeres"
+        },
+        {
+          "minute": "82",
+          "type": "Substitution",
+          "teamId": 57,
+          "player": "Christos Tzolis",
+          "assist": null,
+          "substitutedFor": "Eberechi Eze"
+        },
+        {
+          "minute": "82",
+          "type": "Substitution",
+          "teamId": 1044,
+          "player": "Rayan Vitor Simplício Rocha",
+          "assist": null,
+          "substitutedFor": "Ben Gannon-Doak"
+        },
+        {
+          "minute": "90",
+          "type": "Substitution",
+          "teamId": 57,
+          "player": "Bruno Guimarães",
+          "assist": null,
+          "substitutedFor": "Myles Lewis-Skelly"
+        },
+        {
+          "minute": "90+3",
+          "type": "Yellow Card",
+          "teamId": 1044,
+          "player": "Ryan Christie",
+          "assist": null,
+          "substitutedFor": null
+        }
+      ],
+      "statistics": {
+        "homeTeam": {
+          "teamId": 57,
+          "statistics": [
+            {
+              "displayName": "Expected Goals",
+              "value": 3.95
+            },
+            {
+              "displayName": "Big Chances Created",
+              "value": 5
+            },
+            {
+              "displayName": "Attacks",
+              "value": 77
+            },
+            {
+              "displayName": "Free Kicks",
+              "value": 12
+            },
+            {
+              "displayName": "Expected Assists",
+              "value": 1.87
+            },
+            {
+              "displayName": "Successful Crosses",
+              "value": 3
+            },
+            {
+              "displayName": "Crosses",
+              "value": 14
+            },
+            {
+              "displayName": "Passes Own Half",
+              "value": 179
+            },
+            {
+              "displayName": "Passes Opposition Half",
+              "value": 329
+            },
+            {
+              "displayName": "Successful Long Passes",
+              "value": 28
+            },
+            {
+              "displayName": "Long Passes",
+              "value": 51
+            },
+            {
+              "displayName": "Throw-Ins",
+              "value": 21
+            },
+            {
+              "displayName": "Key Passes",
+              "value": 9
+            },
+            {
+              "displayName": "Passes Into Final Third",
+              "value": 156
+            },
+            {
+              "displayName": "Backward Passes",
+              "value": 67
+            },
+            {
+              "displayName": "Goal Kicks",
+              "value": 10
+            },
+            {
+              "displayName": "Interceptions",
+              "value": 7
+            },
+            {
+              "displayName": "Successful Tackles",
+              "value": 13
+            },
+            {
+              "displayName": "Tackles",
+              "value": 15
+            },
+            {
+              "displayName": "Clearances",
+              "value": 13
+            },
+            {
+              "displayName": "Successful Aerial Duels",
+              "value": 16
+            },
+            {
+              "displayName": "Aerial Duels",
+              "value": 28
+            },
+            {
+              "displayName": "Successful Dribbles",
+              "value": 9
+            },
+            {
+              "displayName": "Dribbles",
+              "value": 17
+            },
+            {
+              "displayName": "Shots accuracy",
+              "value": 0.62
+            },
+            {
+              "displayName": "Failed passes",
+              "value": 72
+            },
+            {
+              "displayName": "Possession",
+              "value": 0.54
+            },
+            {
+              "displayName": "Shots on target",
+              "value": 8
+            },
+            {
+              "displayName": "Corners",
+              "value": 5
+            },
+            {
+              "displayName": "Offsides",
+              "value": 2
+            },
+            {
+              "displayName": "Successful passes",
+              "value": 422
+            },
+            {
+              "displayName": "Red cards",
+              "value": 0
+            },
+            {
+              "displayName": "Shots off target",
+              "value": 2
+            },
+            {
+              "displayName": "Blocked shots",
+              "value": 3
+            },
+            {
+              "displayName": "Shots within penalty area",
+              "value": 11
+            },
+            {
+              "displayName": "Total passes",
+              "value": 494
+            },
+            {
+              "displayName": "Goalkeeper saves",
+              "value": 2
+            },
+            {
+              "displayName": "Fouls",
+              "value": 6
+            },
+            {
+              "displayName": "Yellow cards",
+              "value": 0
+            },
+            {
+              "displayName": "Shots outside penalty area",
+              "value": 2
+            }
+          ]
+        },
+        "awayTeam": {
+          "teamId": 1044,
+          "statistics": [
+            {
+              "displayName": "Expected Goals",
+              "value": 1.7
+            },
+            {
+              "displayName": "Big Chances Created",
+              "value": 2
+            },
+            {
+              "displayName": "Attacks",
+              "value": 74
+            },
+            {
+              "displayName": "Free Kicks",
+              "value": 6
+            },
+            {
+              "displayName": "Expected Assists",
+              "value": 1.49
+            },
+            {
+              "displayName": "Successful Crosses",
+              "value": 8
+            },
+            {
+              "displayName": "Crosses",
+              "value": 18
+            },
+            {
+              "displayName": "Passes Own Half",
+              "value": 154
+            },
+            {
+              "displayName": "Passes Opposition Half",
+              "value": 282
+            },
+            {
+              "displayName": "Successful Long Passes",
+              "value": 14
+            },
+            {
+              "displayName": "Long Passes",
+              "value": 41
+            },
+            {
+              "displayName": "Throw-Ins",
+              "value": 16
+            },
+            {
+              "displayName": "Key Passes",
+              "value": 13
+            },
+            {
+              "displayName": "Passes Into Final Third",
+              "value": 110
+            },
+            {
+              "displayName": "Backward Passes",
+              "value": 81
+            },
+            {
+              "displayName": "Goal Kicks",
+              "value": 7
+            },
+            {
+              "displayName": "Interceptions",
+              "value": 10
+            },
+            {
+              "displayName": "Successful Tackles",
+              "value": 14
+            },
+            {
+              "displayName": "Tackles",
+              "value": 19
+            },
+            {
+              "displayName": "Clearances",
+              "value": 37
+            },
+            {
+              "displayName": "Successful Aerial Duels",
+              "value": 12
+            },
+            {
+              "displayName": "Aerial Duels",
+              "value": 28
+            },
+            {
+              "displayName": "Successful Dribbles",
+              "value": 7
+            },
+            {
+              "displayName": "Dribbles",
+              "value": 15
+            },
+            {
+              "displayName": "Shots accuracy",
+              "value": 0.17
+            },
+            {
+              "displayName": "Failed passes",
+              "value": 57
+            },
+            {
+              "displayName": "Possession",
+              "value": 0.46
+            },
+            {
+              "displayName": "Shots on target",
+              "value": 3
+            },
+            {
+              "displayName": "Corners",
+              "value": 6
+            },
+            {
+              "displayName": "Offsides",
+              "value": 0
+            },
+            {
+              "displayName": "Successful passes",
+              "value": 361
+            },
+            {
+              "displayName": "Red cards",
+              "value": 0
+            },
+            {
+              "displayName": "Shots off target",
+              "value": 12
+            },
+            {
+              "displayName": "Blocked shots",
+              "value": 3
+            },
+            {
+              "displayName": "Shots within penalty area",
+              "value": 13
+            },
+            {
+              "displayName": "Total passes",
+              "value": 418
+            },
+            {
+              "displayName": "Goalkeeper saves",
+              "value": 4
+            },
+            {
+              "displayName": "Fouls",
+              "value": 12
+            },
+            {
+              "displayName": "Yellow cards",
+              "value": 1
+            },
+            {
+              "displayName": "Shots outside penalty area",
+              "value": 5
             }
           ]
         }
