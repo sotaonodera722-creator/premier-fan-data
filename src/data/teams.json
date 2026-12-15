@@ -115,6 +115,29 @@
     }
   },
   {
+    "id": 322,
+    "name": "Hull City AFC",
+    "shortName": "Hull City",
+    "tla": "HUL",
+    "crest": "https://crests.football-data.org/322.png",
+    "clubColors": "Orange / Black",
+    "venue": "Kingston Communications Stadium",
+    "founded": 1904,
+    "coach": "Sergej Jakirović",
+    "record": {
+      "position": 6,
+      "played": 15,
+      "wins": 6,
+      "draws": 6,
+      "losses": 3,
+      "goalsFor": 21,
+      "goalsAgainst": 14,
+      "goalDiff": 7,
+      "points": 24,
+      "winRate": 40
+    }
+  },
+  {
     "id": 341,
     "name": "Leeds United FC",
     "shortName": "Leeds United",
@@ -125,7 +148,7 @@
     "founded": 1904,
     "coach": "Daniel Farke",
     "record": {
-      "position": 6,
+      "position": 7,
       "played": 15,
       "wins": 6,
       "draws": 6,
@@ -148,7 +171,7 @@
     "founded": 1905,
     "coach": "Xabi Alonso",
     "record": {
-      "position": 7,
+      "position": 8,
       "played": 15,
       "wins": 7,
       "draws": 2,
@@ -171,7 +194,7 @@
     "founded": 1872,
     "coach": "Unai Emery",
     "record": {
-      "position": 8,
+      "position": 9,
       "played": 15,
       "wins": 5,
       "draws": 7,
@@ -194,7 +217,7 @@
     "founded": 1881,
     "coach": "Matthias Jaissle",
     "record": {
-      "position": 9,
+      "position": 10,
       "played": 15,
       "wins": 6,
       "draws": 4,
@@ -217,7 +240,7 @@
     "founded": 1890,
     "coach": "Marco Rose",
     "record": {
-      "position": 10,
+      "position": 11,
       "played": 15,
       "wins": 6,
       "draws": 4,
@@ -227,29 +250,6 @@
       "goalDiff": 0,
       "points": 22,
       "winRate": 40
-    }
-  },
-  {
-    "id": 322,
-    "name": "Hull City AFC",
-    "shortName": "Hull City",
-    "tla": "HUL",
-    "crest": "https://crests.football-data.org/322.png",
-    "clubColors": "Orange / Black",
-    "venue": "Kingston Communications Stadium",
-    "founded": 1904,
-    "coach": "Sergej Jakirović",
-    "record": {
-      "position": 11,
-      "played": 14,
-      "wins": 5,
-      "draws": 6,
-      "losses": 3,
-      "goalsFor": 19,
-      "goalsAgainst": 14,
-      "goalDiff": 5,
-      "points": 21,
-      "winRate": 35.7
     }
   },
   {
@@ -264,15 +264,15 @@
     "coach": "Roberto De Zerbi",
     "record": {
       "position": 12,
-      "played": 14,
+      "played": 15,
       "wins": 5,
       "draws": 5,
-      "losses": 4,
+      "losses": 5,
       "goalsFor": 16,
-      "goalsAgainst": 13,
-      "goalDiff": 3,
+      "goalsAgainst": 15,
+      "goalDiff": 1,
       "points": 20,
-      "winRate": 35.7
+      "winRate": 33.3
     }
   },
   {
