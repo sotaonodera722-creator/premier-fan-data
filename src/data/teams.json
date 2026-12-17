@@ -8,7 +8,7 @@
     "clubColors": "Red / White",
     "venue": "Emirates Stadium",
     "founded": 1886,
-    "coach": "Mikel Arteta",
+    "coach": null,
     "record": {
       "position": 1,
       "played": 15,
@@ -31,7 +31,7 @@
     "clubColors": "Sky Blue / White",
     "venue": "Etihad Stadium",
     "founded": 1880,
-    "coach": "Enzo Maresca",
+    "coach": null,
     "record": {
       "position": 2,
       "played": 15,
@@ -54,7 +54,7 @@
     "clubColors": "Blue / White",
     "venue": "The American Express Community Stadium",
     "founded": 1898,
-    "coach": "Fabian Hürzeler",
+    "coach": null,
     "record": {
       "position": 3,
       "played": 15,
@@ -77,7 +77,7 @@
     "clubColors": "Red / White",
     "venue": "Anfield",
     "founded": 1892,
-    "coach": "Andoni Iraola",
+    "coach": null,
     "record": {
       "position": 4,
       "played": 15,
@@ -100,7 +100,7 @@
     "clubColors": "Red / White / Black",
     "venue": "Griffin Park",
     "founded": 1889,
-    "coach": "Keith Andrews",
+    "coach": null,
     "record": {
       "position": 5,
       "played": 15,
@@ -123,7 +123,7 @@
     "clubColors": "Orange / Black",
     "venue": "Kingston Communications Stadium",
     "founded": 1904,
-    "coach": "Sergej Jakirović",
+    "coach": null,
     "record": {
       "position": 6,
       "played": 15,
@@ -146,7 +146,7 @@
     "clubColors": "White / Blue",
     "venue": "Elland Road",
     "founded": 1904,
-    "coach": "Daniel Farke",
+    "coach": null,
     "record": {
       "position": 7,
       "played": 15,
@@ -169,7 +169,7 @@
     "clubColors": "Royal Blue / White",
     "venue": "Stamford Bridge",
     "founded": 1905,
-    "coach": "Xabi Alonso",
+    "coach": null,
     "record": {
       "position": 8,
       "played": 15,
@@ -192,7 +192,7 @@
     "clubColors": "Claret / Sky Blue",
     "venue": "Villa Park",
     "founded": 1872,
-    "coach": "Unai Emery",
+    "coach": null,
     "record": {
       "position": 9,
       "played": 15,
@@ -215,7 +215,7 @@
     "clubColors": "Black / White",
     "venue": "St. James' Park",
     "founded": 1881,
-    "coach": "Matthias Jaissle",
+    "coach": null,
     "record": {
       "position": 10,
       "played": 15,
@@ -238,7 +238,7 @@
     "clubColors": "Red / Black",
     "venue": "Vitality Stadium",
     "founded": 1890,
-    "coach": "Marco Rose",
+    "coach": null,
     "record": {
       "position": 11,
       "played": 15,
@@ -284,7 +284,7 @@
     "clubColors": "Blue / White",
     "venue": "Goodison Park",
     "founded": 1878,
-    "coach": "David Moyes",
+    "coach": null,
     "record": {
       "position": 13,
       "played": 15,
@@ -307,7 +307,7 @@
     "clubColors": "Red / White",
     "venue": "The City Ground",
     "founded": 1865,
-    "coach": "Oliver Glasner",
+    "coach": null,
     "record": {
       "position": 14,
       "played": 15,
@@ -330,7 +330,7 @@
     "clubColors": "Sky Blue / White",
     "venue": "Coventry Building Society Arena",
     "founded": 1883,
-    "coach": "Frank Lampard",
+    "coach": null,
     "record": {
       "position": 15,
       "played": 15,
@@ -353,7 +353,7 @@
     "clubColors": "White / Black",
     "venue": "Craven Cottage",
     "founded": 1879,
-    "coach": "Arbeloa",
+    "coach": null,
     "record": {
       "position": 16,
       "played": 15,
@@ -376,7 +376,7 @@
     "clubColors": "Red / White",
     "venue": "Stadium of Light",
     "founded": 1879,
-    "coach": "Regis Le Bris",
+    "coach": null,
     "record": {
       "position": 17,
       "played": 15,
@@ -399,7 +399,7 @@
     "clubColors": "Blue / White",
     "venue": "Portman Road Stadium",
     "founded": 1887,
-    "coach": "Gary O'Neil",
+    "coach": null,
     "record": {
       "position": 18,
       "played": 15,
@@ -422,7 +422,7 @@
     "clubColors": "Red / White",
     "venue": "Old Trafford",
     "founded": 1878,
-    "coach": "Michael Carrick",
+    "coach": null,
     "record": {
       "position": 19,
       "played": 15,
@@ -445,7 +445,7 @@
     "clubColors": "Red / Blue",
     "venue": "Selhurst Park",
     "founded": 1905,
-    "coach": "Pierre Sage",
+    "coach": null,
     "record": {
       "position": 20,
       "played": 15,
