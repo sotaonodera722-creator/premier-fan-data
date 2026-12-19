@@ -103,15 +103,38 @@
     "coach": null,
     "record": {
       "position": 5,
-      "played": 15,
+      "played": 16,
       "wins": 6,
       "draws": 7,
-      "losses": 2,
-      "goalsFor": 28,
-      "goalsAgainst": 13,
-      "goalDiff": 15,
+      "losses": 3,
+      "goalsFor": 29,
+      "goalsAgainst": 17,
+      "goalDiff": 12,
       "points": 25,
-      "winRate": 40
+      "winRate": 37.5
+    }
+  },
+  {
+    "id": 67,
+    "name": "Newcastle United FC",
+    "shortName": "Newcastle",
+    "tla": "NEW",
+    "crest": "https://crests.football-data.org/67.png",
+    "clubColors": "Black / White",
+    "venue": "St. James' Park",
+    "founded": 1881,
+    "coach": null,
+    "record": {
+      "position": 6,
+      "played": 16,
+      "wins": 7,
+      "draws": 4,
+      "losses": 5,
+      "goalsFor": 25,
+      "goalsAgainst": 21,
+      "goalDiff": 4,
+      "points": 25,
+      "winRate": 43.8
     }
   },
   {
@@ -125,7 +148,7 @@
     "founded": 1904,
     "coach": null,
     "record": {
-      "position": 6,
+      "position": 7,
       "played": 15,
       "wins": 6,
       "draws": 6,
@@ -148,7 +171,7 @@
     "founded": 1904,
     "coach": null,
     "record": {
-      "position": 7,
+      "position": 8,
       "played": 15,
       "wins": 6,
       "draws": 6,
@@ -171,7 +194,7 @@
     "founded": 1905,
     "coach": null,
     "record": {
-      "position": 8,
+      "position": 9,
       "played": 15,
       "wins": 7,
       "draws": 2,
@@ -194,7 +217,7 @@
     "founded": 1872,
     "coach": null,
     "record": {
-      "position": 9,
+      "position": 10,
       "played": 15,
       "wins": 5,
       "draws": 7,
@@ -204,29 +227,6 @@
       "goalDiff": 4,
       "points": 22,
       "winRate": 33.3
-    }
-  },
-  {
-    "id": 67,
-    "name": "Newcastle United FC",
-    "shortName": "Newcastle",
-    "tla": "NEW",
-    "crest": "https://crests.football-data.org/67.png",
-    "clubColors": "Black / White",
-    "venue": "St. James' Park",
-    "founded": 1881,
-    "coach": null,
-    "record": {
-      "position": 10,
-      "played": 15,
-      "wins": 6,
-      "draws": 4,
-      "losses": 5,
-      "goalsFor": 21,
-      "goalsAgainst": 20,
-      "goalDiff": 1,
-      "points": 22,
-      "winRate": 40
     }
   },
   {
