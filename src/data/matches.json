@@ -3,7 +3,7 @@
     "competition": "Premier League",
     "season": "2026/27",
     "currentMatchday": 16,
-    "lastUpdated": "2026-12-20T16:59:09.069Z",
+    "lastUpdated": "2026-12-20T23:10:19.116Z",
     "source": "football-data.org"
   },
   "matches": [
@@ -1661,56 +1661,56 @@
       "id": 560695,
       "matchday": 16,
       "utcDate": "2026-12-19T12:30:00Z",
-      "status": "FINISHED",
-      "played": true,
+      "status": "TIMED",
+      "played": false,
       "homeTeamId": 402,
       "awayTeamId": 67,
-      "homeGoals": 1,
-      "awayGoals": 4
+      "homeGoals": null,
+      "awayGoals": null
     },
     {
       "id": 560692,
       "matchday": 16,
       "utcDate": "2026-12-19T15:00:00Z",
-      "status": "FINISHED",
-      "played": true,
+      "status": "TIMED",
+      "played": false,
       "homeTeamId": 341,
       "awayTeamId": 63,
-      "homeGoals": 3,
-      "awayGoals": 0
+      "homeGoals": null,
+      "awayGoals": null
     },
     {
       "id": 560696,
       "matchday": 16,
       "utcDate": "2026-12-19T15:00:00Z",
-      "status": "FINISHED",
-      "played": true,
+      "status": "TIMED",
+      "played": false,
       "homeTeamId": 65,
       "awayTeamId": 322,
-      "homeGoals": 2,
-      "awayGoals": 1
+      "homeGoals": null,
+      "awayGoals": null
     },
     {
       "id": 560698,
       "matchday": 16,
       "utcDate": "2026-12-19T15:00:00Z",
-      "status": "FINISHED",
-      "played": true,
+      "status": "TIMED",
+      "played": false,
       "homeTeamId": 1044,
       "awayTeamId": 1076,
-      "homeGoals": 1,
-      "awayGoals": 1
+      "homeGoals": null,
+      "awayGoals": null
     },
     {
       "id": 560700,
       "matchday": 16,
       "utcDate": "2026-12-19T17:30:00Z",
-      "status": "FINISHED",
-      "played": true,
+      "status": "TIMED",
+      "played": false,
       "homeTeamId": 64,
       "awayTeamId": 73,
-      "homeGoals": 2,
-      "awayGoals": 1
+      "homeGoals": null,
+      "awayGoals": null
     },
     {
       "id": 560693,
