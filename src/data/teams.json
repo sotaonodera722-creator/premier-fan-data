@@ -11,15 +11,15 @@
     "coach": null,
     "record": {
       "position": 1,
-      "played": 15,
-      "wins": 10,
+      "played": 16,
+      "wins": 11,
       "draws": 4,
       "losses": 1,
-      "goalsFor": 25,
+      "goalsFor": 26,
       "goalsAgainst": 12,
-      "goalDiff": 13,
-      "points": 34,
-      "winRate": 66.7
+      "goalDiff": 14,
+      "points": 37,
+      "winRate": 68.8
     }
   },
   {
@@ -46,29 +46,6 @@
     }
   },
   {
-    "id": 64,
-    "name": "Liverpool FC",
-    "shortName": "Liverpool",
-    "tla": "LIV",
-    "crest": "https://crests.football-data.org/64.png",
-    "clubColors": "Red / White",
-    "venue": "Anfield",
-    "founded": 1892,
-    "coach": null,
-    "record": {
-      "position": 3,
-      "played": 16,
-      "wins": 8,
-      "draws": 5,
-      "losses": 3,
-      "goalsFor": 23,
-      "goalsAgainst": 16,
-      "goalDiff": 7,
-      "points": 29,
-      "winRate": 50
-    }
-  },
-  {
     "id": 397,
     "name": "Brighton & Hove Albion FC",
     "shortName": "Brighton Hove",
@@ -79,16 +56,39 @@
     "founded": 1898,
     "coach": null,
     "record": {
-      "position": 4,
-      "played": 15,
-      "wins": 8,
+      "position": 3,
+      "played": 16,
+      "wins": 9,
       "draws": 3,
       "losses": 4,
-      "goalsFor": 28,
+      "goalsFor": 32,
       "goalsAgainst": 11,
-      "goalDiff": 17,
-      "points": 27,
-      "winRate": 53.3
+      "goalDiff": 21,
+      "points": 30,
+      "winRate": 56.3
+    }
+  },
+  {
+    "id": 64,
+    "name": "Liverpool FC",
+    "shortName": "Liverpool",
+    "tla": "LIV",
+    "crest": "https://crests.football-data.org/64.png",
+    "clubColors": "Red / White",
+    "venue": "Anfield",
+    "founded": 1892,
+    "coach": null,
+    "record": {
+      "position": 4,
+      "played": 16,
+      "wins": 8,
+      "draws": 5,
+      "losses": 3,
+      "goalsFor": 23,
+      "goalsAgainst": 16,
+      "goalDiff": 7,
+      "points": 29,
+      "winRate": 50
     }
   },
   {
@@ -276,6 +276,29 @@
     }
   },
   {
+    "id": 351,
+    "name": "Nottingham Forest FC",
+    "shortName": "Nottingham",
+    "tla": "NOT",
+    "crest": "https://crests.football-data.org/351.png",
+    "clubColors": "Red / White",
+    "venue": "The City Ground",
+    "founded": 1865,
+    "coach": null,
+    "record": {
+      "position": 13,
+      "played": 16,
+      "wins": 4,
+      "draws": 6,
+      "losses": 6,
+      "goalsFor": 17,
+      "goalsAgainst": 21,
+      "goalDiff": -4,
+      "points": 18,
+      "winRate": 25
+    }
+  },
+  {
     "id": 62,
     "name": "Everton FC",
     "shortName": "Everton",
@@ -286,16 +309,16 @@
     "founded": 1878,
     "coach": null,
     "record": {
-      "position": 13,
-      "played": 15,
+      "position": 14,
+      "played": 16,
       "wins": 4,
       "draws": 6,
-      "losses": 5,
-      "goalsFor": 17,
-      "goalsAgainst": 21,
-      "goalDiff": -4,
+      "losses": 6,
+      "goalsFor": 18,
+      "goalsAgainst": 23,
+      "goalDiff": -5,
       "points": 18,
-      "winRate": 26.7
+      "winRate": 25
     }
   },
   {
@@ -309,7 +332,7 @@
     "founded": 1883,
     "coach": null,
     "record": {
-      "position": 14,
+      "position": 15,
       "played": 16,
       "wins": 5,
       "draws": 1,
@@ -319,52 +342,6 @@
       "goalDiff": -17,
       "points": 16,
       "winRate": 31.3
-    }
-  },
-  {
-    "id": 351,
-    "name": "Nottingham Forest FC",
-    "shortName": "Nottingham",
-    "tla": "NOT",
-    "crest": "https://crests.football-data.org/351.png",
-    "clubColors": "Red / White",
-    "venue": "The City Ground",
-    "founded": 1865,
-    "coach": null,
-    "record": {
-      "position": 15,
-      "played": 15,
-      "wins": 3,
-      "draws": 6,
-      "losses": 6,
-      "goalsFor": 15,
-      "goalsAgainst": 20,
-      "goalDiff": -5,
-      "points": 15,
-      "winRate": 20
-    }
-  },
-  {
-    "id": 63,
-    "name": "Fulham FC",
-    "shortName": "Fulham",
-    "tla": "FUL",
-    "crest": "https://crests.football-data.org/63.png",
-    "clubColors": "White / Black",
-    "venue": "Craven Cottage",
-    "founded": 1879,
-    "coach": null,
-    "record": {
-      "position": 16,
-      "played": 16,
-      "wins": 2,
-      "draws": 7,
-      "losses": 7,
-      "goalsFor": 15,
-      "goalsAgainst": 23,
-      "goalDiff": -8,
-      "points": 13,
-      "winRate": 12.5
     }
   },
   {
@@ -378,62 +355,39 @@
     "founded": 1879,
     "coach": null,
     "record": {
-      "position": 17,
-      "played": 15,
+      "position": 16,
+      "played": 16,
       "wins": 3,
-      "draws": 4,
-      "losses": 8,
-      "goalsFor": 12,
-      "goalsAgainst": 23,
-      "goalDiff": -11,
-      "points": 13,
-      "winRate": 20
-    }
-  },
-  {
-    "id": 349,
-    "name": "Ipswich Town FC",
-    "shortName": "Ipswich Town",
-    "tla": "IPS",
-    "crest": "https://crests.football-data.org/349.png",
-    "clubColors": "Blue / White",
-    "venue": "Portman Road Stadium",
-    "founded": 1887,
-    "coach": null,
-    "record": {
-      "position": 18,
-      "played": 15,
-      "wins": 3,
-      "draws": 3,
-      "losses": 9,
-      "goalsFor": 18,
-      "goalsAgainst": 31,
-      "goalDiff": -13,
-      "points": 12,
-      "winRate": 20
-    }
-  },
-  {
-    "id": 66,
-    "name": "Manchester United FC",
-    "shortName": "Man United",
-    "tla": "MUN",
-    "crest": "https://crests.football-data.org/66.png",
-    "clubColors": "Red / White",
-    "venue": "Old Trafford",
-    "founded": 1878,
-    "coach": null,
-    "record": {
-      "position": 19,
-      "played": 15,
-      "wins": 2,
       "draws": 5,
       "losses": 8,
-      "goalsFor": 19,
-      "goalsAgainst": 32,
-      "goalDiff": -13,
-      "points": 11,
-      "winRate": 13.3
+      "goalsFor": 14,
+      "goalsAgainst": 25,
+      "goalDiff": -11,
+      "points": 14,
+      "winRate": 18.8
+    }
+  },
+  {
+    "id": 63,
+    "name": "Fulham FC",
+    "shortName": "Fulham",
+    "tla": "FUL",
+    "crest": "https://crests.football-data.org/63.png",
+    "clubColors": "White / Black",
+    "venue": "Craven Cottage",
+    "founded": 1879,
+    "coach": null,
+    "record": {
+      "position": 17,
+      "played": 16,
+      "wins": 2,
+      "draws": 7,
+      "losses": 7,
+      "goalsFor": 15,
+      "goalsAgainst": 23,
+      "goalDiff": -8,
+      "points": 13,
+      "winRate": 12.5
     }
   },
   {
@@ -447,16 +401,62 @@
     "founded": 1905,
     "coach": null,
     "record": {
-      "position": 20,
-      "played": 15,
+      "position": 18,
+      "played": 16,
       "wins": 3,
-      "draws": 2,
+      "draws": 3,
       "losses": 10,
-      "goalsFor": 20,
-      "goalsAgainst": 36,
+      "goalsFor": 22,
+      "goalsAgainst": 38,
       "goalDiff": -16,
+      "points": 12,
+      "winRate": 18.8
+    }
+  },
+  {
+    "id": 349,
+    "name": "Ipswich Town FC",
+    "shortName": "Ipswich Town",
+    "tla": "IPS",
+    "crest": "https://crests.football-data.org/349.png",
+    "clubColors": "Blue / White",
+    "venue": "Portman Road Stadium",
+    "founded": 1887,
+    "coach": null,
+    "record": {
+      "position": 19,
+      "played": 16,
+      "wins": 3,
+      "draws": 3,
+      "losses": 10,
+      "goalsFor": 18,
+      "goalsAgainst": 35,
+      "goalDiff": -17,
+      "points": 12,
+      "winRate": 18.8
+    }
+  },
+  {
+    "id": 66,
+    "name": "Manchester United FC",
+    "shortName": "Man United",
+    "tla": "MUN",
+    "crest": "https://crests.football-data.org/66.png",
+    "clubColors": "Red / White",
+    "venue": "Old Trafford",
+    "founded": 1878,
+    "coach": null,
+    "record": {
+      "position": 20,
+      "played": 16,
+      "wins": 2,
+      "draws": 5,
+      "losses": 9,
+      "goalsFor": 19,
+      "goalsAgainst": 33,
+      "goalDiff": -14,
       "points": 11,
-      "winRate": 20
+      "winRate": 12.5
     }
   }
 ]
