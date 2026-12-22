@@ -138,6 +138,29 @@
     }
   },
   {
+    "id": 58,
+    "name": "Aston Villa FC",
+    "shortName": "Aston Villa",
+    "tla": "AVL",
+    "crest": "https://crests.football-data.org/58.png",
+    "clubColors": "Claret / Sky Blue",
+    "venue": "Villa Park",
+    "founded": 1872,
+    "coach": null,
+    "record": {
+      "position": 7,
+      "played": 16,
+      "wins": 6,
+      "draws": 7,
+      "losses": 3,
+      "goalsFor": 29,
+      "goalsAgainst": 23,
+      "goalDiff": 6,
+      "points": 25,
+      "winRate": 37.5
+    }
+  },
+  {
     "id": 67,
     "name": "Newcastle United FC",
     "shortName": "Newcastle",
@@ -148,7 +171,7 @@
     "founded": 1881,
     "coach": null,
     "record": {
-      "position": 7,
+      "position": 8,
       "played": 16,
       "wins": 7,
       "draws": 4,
@@ -171,7 +194,7 @@
     "founded": 1904,
     "coach": null,
     "record": {
-      "position": 8,
+      "position": 9,
       "played": 16,
       "wins": 6,
       "draws": 6,
@@ -194,16 +217,16 @@
     "founded": 1905,
     "coach": null,
     "record": {
-      "position": 9,
-      "played": 15,
+      "position": 10,
+      "played": 16,
       "wins": 7,
       "draws": 2,
-      "losses": 6,
+      "losses": 7,
       "goalsFor": 30,
-      "goalsAgainst": 27,
-      "goalDiff": 3,
+      "goalsAgainst": 29,
+      "goalDiff": 1,
       "points": 23,
-      "winRate": 46.7
+      "winRate": 43.8
     }
   },
   {
@@ -217,7 +240,7 @@
     "founded": 1890,
     "coach": null,
     "record": {
-      "position": 10,
+      "position": 11,
       "played": 16,
       "wins": 6,
       "draws": 5,
@@ -227,29 +250,6 @@
       "goalDiff": 0,
       "points": 23,
       "winRate": 37.5
-    }
-  },
-  {
-    "id": 58,
-    "name": "Aston Villa FC",
-    "shortName": "Aston Villa",
-    "tla": "AVL",
-    "crest": "https://crests.football-data.org/58.png",
-    "clubColors": "Claret / Sky Blue",
-    "venue": "Villa Park",
-    "founded": 1872,
-    "coach": null,
-    "record": {
-      "position": 11,
-      "played": 15,
-      "wins": 5,
-      "draws": 7,
-      "losses": 3,
-      "goalsFor": 27,
-      "goalsAgainst": 23,
-      "goalDiff": 4,
-      "points": 22,
-      "winRate": 33.3
     }
   },
   {
