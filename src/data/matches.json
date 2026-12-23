@@ -3,7 +3,7 @@
     "competition": "Premier League",
     "season": "2026/27",
     "currentMatchday": 16,
-    "lastUpdated": "2026-12-23T11:15:29.414Z",
+    "lastUpdated": "2026-12-23T18:47:34.908Z",
     "source": "football-data.org"
   },
   "matches": [
@@ -2538,13 +2538,24 @@
       "awayGoals": null
     },
     {
-      "id": 560772,
+      "id": 560779,
       "matchday": 24,
-      "utcDate": "2027-02-06T15:00:00Z",
+      "utcDate": "2027-02-05T20:00:00Z",
       "status": "TIMED",
       "played": false,
-      "homeTeamId": 57,
-      "awayTeamId": 64,
+      "homeTeamId": 341,
+      "awayTeamId": 1044,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": 560776,
+      "matchday": 24,
+      "utcDate": "2027-02-06T12:30:00Z",
+      "status": "TIMED",
+      "played": false,
+      "homeTeamId": 349,
+      "awayTeamId": 73,
       "homeGoals": null,
       "awayGoals": null
     },
@@ -2582,61 +2593,6 @@
       "awayGoals": null
     },
     {
-      "id": 560776,
-      "matchday": 24,
-      "utcDate": "2027-02-06T15:00:00Z",
-      "status": "TIMED",
-      "played": false,
-      "homeTeamId": 349,
-      "awayTeamId": 73,
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "id": 560777,
-      "matchday": 24,
-      "utcDate": "2027-02-06T15:00:00Z",
-      "status": "TIMED",
-      "played": false,
-      "homeTeamId": 62,
-      "awayTeamId": 67,
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "id": 560778,
-      "matchday": 24,
-      "utcDate": "2027-02-06T15:00:00Z",
-      "status": "TIMED",
-      "played": false,
-      "homeTeamId": 63,
-      "awayTeamId": 65,
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "id": 560779,
-      "matchday": 24,
-      "utcDate": "2027-02-06T15:00:00Z",
-      "status": "TIMED",
-      "played": false,
-      "homeTeamId": 341,
-      "awayTeamId": 1044,
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "id": 560780,
-      "matchday": 24,
-      "utcDate": "2027-02-06T15:00:00Z",
-      "status": "TIMED",
-      "played": false,
-      "homeTeamId": 66,
-      "awayTeamId": 61,
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
       "id": 560781,
       "matchday": 24,
       "utcDate": "2027-02-06T15:00:00Z",
@@ -2648,23 +2604,45 @@
       "awayGoals": null
     },
     {
-      "id": 560782,
-      "matchday": 25,
-      "utcDate": "2027-02-10T20:00:00Z",
+      "id": 560780,
+      "matchday": 24,
+      "utcDate": "2027-02-06T17:30:00Z",
       "status": "TIMED",
       "played": false,
-      "homeTeamId": 62,
-      "awayTeamId": 341,
+      "homeTeamId": 66,
+      "awayTeamId": 61,
       "homeGoals": null,
       "awayGoals": null
     },
     {
-      "id": 560783,
-      "matchday": 25,
-      "utcDate": "2027-02-10T20:00:00Z",
+      "id": 560777,
+      "matchday": 24,
+      "utcDate": "2027-02-07T14:00:00Z",
       "status": "TIMED",
       "played": false,
-      "homeTeamId": 1076,
+      "homeTeamId": 62,
+      "awayTeamId": 67,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": 560778,
+      "matchday": 24,
+      "utcDate": "2027-02-07T14:00:00Z",
+      "status": "TIMED",
+      "played": false,
+      "homeTeamId": 63,
+      "awayTeamId": 65,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": 560772,
+      "matchday": 24,
+      "utcDate": "2027-02-07T16:30:00Z",
+      "status": "TIMED",
+      "played": false,
+      "homeTeamId": 57,
       "awayTeamId": 64,
       "homeGoals": null,
       "awayGoals": null
@@ -2672,7 +2650,7 @@
     {
       "id": 560784,
       "matchday": 25,
-      "utcDate": "2027-02-10T20:00:00Z",
+      "utcDate": "2027-02-09T19:30:00Z",
       "status": "TIMED",
       "played": false,
       "homeTeamId": 322,
@@ -2683,7 +2661,7 @@
     {
       "id": 560785,
       "matchday": 25,
-      "utcDate": "2027-02-10T20:00:00Z",
+      "utcDate": "2027-02-09T19:30:00Z",
       "status": "TIMED",
       "played": false,
       "homeTeamId": 58,
@@ -2694,7 +2672,7 @@
     {
       "id": 560786,
       "matchday": 25,
-      "utcDate": "2027-02-10T20:00:00Z",
+      "utcDate": "2027-02-09T19:30:00Z",
       "status": "TIMED",
       "played": false,
       "homeTeamId": 354,
@@ -2703,9 +2681,42 @@
       "awayGoals": null
     },
     {
+      "id": 560790,
+      "matchday": 25,
+      "utcDate": "2027-02-09T20:15:00Z",
+      "status": "TIMED",
+      "played": false,
+      "homeTeamId": 66,
+      "awayTeamId": 397,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": 560782,
+      "matchday": 25,
+      "utcDate": "2027-02-10T19:30:00Z",
+      "status": "TIMED",
+      "played": false,
+      "homeTeamId": 62,
+      "awayTeamId": 341,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": 560783,
+      "matchday": 25,
+      "utcDate": "2027-02-10T19:30:00Z",
+      "status": "TIMED",
+      "played": false,
+      "homeTeamId": 1076,
+      "awayTeamId": 64,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
       "id": 560787,
       "matchday": 25,
-      "utcDate": "2027-02-10T20:00:00Z",
+      "utcDate": "2027-02-10T19:30:00Z",
       "status": "TIMED",
       "played": false,
       "homeTeamId": 67,
@@ -2716,7 +2727,7 @@
     {
       "id": 560788,
       "matchday": 25,
-      "utcDate": "2027-02-10T20:00:00Z",
+      "utcDate": "2027-02-10T19:30:00Z",
       "status": "TIMED",
       "played": false,
       "homeTeamId": 63,
@@ -2727,7 +2738,7 @@
     {
       "id": 560789,
       "matchday": 25,
-      "utcDate": "2027-02-10T20:00:00Z",
+      "utcDate": "2027-02-10T20:15:00Z",
       "status": "TIMED",
       "played": false,
       "homeTeamId": 73,
@@ -2736,20 +2747,9 @@
       "awayGoals": null
     },
     {
-      "id": 560790,
-      "matchday": 25,
-      "utcDate": "2027-02-10T20:00:00Z",
-      "status": "TIMED",
-      "played": false,
-      "homeTeamId": 66,
-      "awayTeamId": 397,
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
       "id": 560791,
       "matchday": 25,
-      "utcDate": "2027-02-10T20:00:00Z",
+      "utcDate": "2027-02-11T20:00:00Z",
       "status": "TIMED",
       "played": false,
       "homeTeamId": 349,
@@ -2758,13 +2758,13 @@
       "awayGoals": null
     },
     {
-      "id": 560792,
+      "id": 560797,
       "matchday": 26,
-      "utcDate": "2027-02-20T15:00:00Z",
+      "utcDate": "2027-02-20T12:30:00Z",
       "status": "TIMED",
       "played": false,
-      "homeTeamId": 65,
-      "awayTeamId": 67,
+      "homeTeamId": 57,
+      "awayTeamId": 63,
       "homeGoals": null,
       "awayGoals": null
     },
@@ -2802,50 +2802,6 @@
       "awayGoals": null
     },
     {
-      "id": 560796,
-      "matchday": 26,
-      "utcDate": "2027-02-20T15:00:00Z",
-      "status": "TIMED",
-      "played": false,
-      "homeTeamId": 64,
-      "awayTeamId": 322,
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "id": 560797,
-      "matchday": 26,
-      "utcDate": "2027-02-20T15:00:00Z",
-      "status": "TIMED",
-      "played": false,
-      "homeTeamId": 57,
-      "awayTeamId": 63,
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "id": 560798,
-      "matchday": 26,
-      "utcDate": "2027-02-20T15:00:00Z",
-      "status": "TIMED",
-      "played": false,
-      "homeTeamId": 351,
-      "awayTeamId": 66,
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "id": 560799,
-      "matchday": 26,
-      "utcDate": "2027-02-20T15:00:00Z",
-      "status": "TIMED",
-      "played": false,
-      "homeTeamId": 397,
-      "awayTeamId": 73,
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
       "id": 560800,
       "matchday": 26,
       "utcDate": "2027-02-20T15:00:00Z",
@@ -2868,6 +2824,72 @@
       "awayGoals": null
     },
     {
+      "id": 560792,
+      "matchday": 26,
+      "utcDate": "2027-02-20T17:30:00Z",
+      "status": "TIMED",
+      "played": false,
+      "homeTeamId": 65,
+      "awayTeamId": 67,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": 560796,
+      "matchday": 26,
+      "utcDate": "2027-02-21T14:00:00Z",
+      "status": "TIMED",
+      "played": false,
+      "homeTeamId": 64,
+      "awayTeamId": 322,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": 560798,
+      "matchday": 26,
+      "utcDate": "2027-02-21T16:30:00Z",
+      "status": "TIMED",
+      "played": false,
+      "homeTeamId": 351,
+      "awayTeamId": 66,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": 560799,
+      "matchday": 26,
+      "utcDate": "2027-02-22T20:00:00Z",
+      "status": "TIMED",
+      "played": false,
+      "homeTeamId": 397,
+      "awayTeamId": 73,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": 560807,
+      "matchday": 27,
+      "utcDate": "2027-02-26T20:00:00Z",
+      "status": "TIMED",
+      "played": false,
+      "homeTeamId": 63,
+      "awayTeamId": 341,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": 560811,
+      "matchday": 27,
+      "utcDate": "2027-02-27T12:30:00Z",
+      "status": "TIMED",
+      "played": false,
+      "homeTeamId": 322,
+      "awayTeamId": 65,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
       "id": 560802,
       "matchday": 27,
       "utcDate": "2027-02-27T15:00:00Z",
@@ -2875,17 +2897,6 @@
       "played": false,
       "homeTeamId": 354,
       "awayTeamId": 71,
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "id": 560803,
-      "matchday": 27,
-      "utcDate": "2027-02-27T15:00:00Z",
-      "status": "TIMED",
-      "played": false,
-      "homeTeamId": 66,
-      "awayTeamId": 57,
       "homeGoals": null,
       "awayGoals": null
     },
@@ -2923,39 +2934,6 @@
       "awayGoals": null
     },
     {
-      "id": 560807,
-      "matchday": 27,
-      "utcDate": "2027-02-27T15:00:00Z",
-      "status": "TIMED",
-      "played": false,
-      "homeTeamId": 63,
-      "awayTeamId": 341,
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "id": 560808,
-      "matchday": 27,
-      "utcDate": "2027-02-27T15:00:00Z",
-      "status": "TIMED",
-      "played": false,
-      "homeTeamId": 58,
-      "awayTeamId": 61,
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "id": 560809,
-      "matchday": 27,
-      "utcDate": "2027-02-27T15:00:00Z",
-      "status": "TIMED",
-      "played": false,
-      "homeTeamId": 73,
-      "awayTeamId": 64,
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
       "id": 560810,
       "matchday": 27,
       "utcDate": "2027-02-27T15:00:00Z",
@@ -2967,13 +2945,35 @@
       "awayGoals": null
     },
     {
-      "id": 560811,
+      "id": 560809,
       "matchday": 27,
-      "utcDate": "2027-02-27T15:00:00Z",
+      "utcDate": "2027-02-27T17:30:00Z",
       "status": "TIMED",
       "played": false,
-      "homeTeamId": 322,
-      "awayTeamId": 65,
+      "homeTeamId": 73,
+      "awayTeamId": 64,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": 560808,
+      "matchday": 27,
+      "utcDate": "2027-02-28T14:00:00Z",
+      "status": "TIMED",
+      "played": false,
+      "homeTeamId": 58,
+      "awayTeamId": 61,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": 560803,
+      "matchday": 27,
+      "utcDate": "2027-02-28T16:30:00Z",
+      "status": "TIMED",
+      "played": false,
+      "homeTeamId": 66,
+      "awayTeamId": 57,
       "homeGoals": null,
       "awayGoals": null
     },
