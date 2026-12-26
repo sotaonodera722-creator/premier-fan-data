@@ -92,6 +92,29 @@
     }
   },
   {
+    "id": 58,
+    "name": "Aston Villa FC",
+    "shortName": "Aston Villa",
+    "tla": "AVL",
+    "crest": "https://crests.football-data.org/58.png",
+    "clubColors": "Claret / Sky Blue",
+    "venue": "Villa Park",
+    "founded": 1872,
+    "coach": null,
+    "record": {
+      "position": 5,
+      "played": 17,
+      "wins": 7,
+      "draws": 7,
+      "losses": 3,
+      "goalsFor": 31,
+      "goalsAgainst": 23,
+      "goalDiff": 8,
+      "points": 28,
+      "winRate": 41.2
+    }
+  },
+  {
     "id": 341,
     "name": "Leeds United FC",
     "shortName": "Leeds United",
@@ -102,16 +125,16 @@
     "founded": 1904,
     "coach": null,
     "record": {
-      "position": 5,
-      "played": 16,
+      "position": 6,
+      "played": 17,
       "wins": 7,
       "draws": 6,
-      "losses": 3,
+      "losses": 4,
       "goalsFor": 22,
-      "goalsAgainst": 12,
-      "goalDiff": 10,
+      "goalsAgainst": 14,
+      "goalDiff": 8,
       "points": 27,
-      "winRate": 43.8
+      "winRate": 41.2
     }
   },
   {
@@ -125,7 +148,7 @@
     "founded": 1889,
     "coach": null,
     "record": {
-      "position": 6,
+      "position": 7,
       "played": 16,
       "wins": 6,
       "draws": 7,
@@ -133,29 +156,6 @@
       "goalsFor": 29,
       "goalsAgainst": 17,
       "goalDiff": 12,
-      "points": 25,
-      "winRate": 37.5
-    }
-  },
-  {
-    "id": 58,
-    "name": "Aston Villa FC",
-    "shortName": "Aston Villa",
-    "tla": "AVL",
-    "crest": "https://crests.football-data.org/58.png",
-    "clubColors": "Claret / Sky Blue",
-    "venue": "Villa Park",
-    "founded": 1872,
-    "coach": null,
-    "record": {
-      "position": 7,
-      "played": 16,
-      "wins": 6,
-      "draws": 7,
-      "losses": 3,
-      "goalsFor": 29,
-      "goalsAgainst": 23,
-      "goalDiff": 6,
       "points": 25,
       "winRate": 37.5
     }
