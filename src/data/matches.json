@@ -3,7 +3,7 @@
     "competition": "Premier League",
     "season": "2026/27",
     "currentMatchday": 17,
-    "lastUpdated": "2026-12-26T19:58:52.748Z",
+    "lastUpdated": "2026-12-26T23:32:29.131Z",
     "source": "football-data.org"
   },
   "matches": [
@@ -1837,12 +1837,12 @@
       "id": 560707,
       "matchday": 17,
       "utcDate": "2026-12-26T20:00:00Z",
-      "status": "TIMED",
-      "played": false,
+      "status": "FINISHED",
+      "played": true,
       "homeTeamId": 67,
       "awayTeamId": 65,
-      "homeGoals": null,
-      "awayGoals": null
+      "homeGoals": 1,
+      "awayGoals": 2
     },
     {
       "id": 560706,

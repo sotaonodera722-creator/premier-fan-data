@@ -23,29 +23,6 @@
     }
   },
   {
-    "id": 397,
-    "name": "Brighton & Hove Albion FC",
-    "shortName": "Brighton Hove",
-    "tla": "BHA",
-    "crest": "https://crests.football-data.org/397.png",
-    "clubColors": "Blue / White",
-    "venue": "The American Express Community Stadium",
-    "founded": 1898,
-    "coach": null,
-    "record": {
-      "position": 2,
-      "played": 17,
-      "wins": 10,
-      "draws": 3,
-      "losses": 4,
-      "goalsFor": 36,
-      "goalsAgainst": 11,
-      "goalDiff": 25,
-      "points": 33,
-      "winRate": 58.8
-    }
-  },
-  {
     "id": 65,
     "name": "Manchester City FC",
     "shortName": "Man City",
@@ -56,16 +33,39 @@
     "founded": 1880,
     "coach": null,
     "record": {
-      "position": 3,
-      "played": 16,
-      "wins": 9,
+      "position": 2,
+      "played": 17,
+      "wins": 10,
       "draws": 4,
       "losses": 3,
-      "goalsFor": 32,
-      "goalsAgainst": 21,
-      "goalDiff": 11,
-      "points": 31,
-      "winRate": 56.3
+      "goalsFor": 34,
+      "goalsAgainst": 22,
+      "goalDiff": 12,
+      "points": 34,
+      "winRate": 58.8
+    }
+  },
+  {
+    "id": 397,
+    "name": "Brighton & Hove Albion FC",
+    "shortName": "Brighton Hove",
+    "tla": "BHA",
+    "crest": "https://crests.football-data.org/397.png",
+    "clubColors": "Blue / White",
+    "venue": "The American Express Community Stadium",
+    "founded": 1898,
+    "coach": null,
+    "record": {
+      "position": 3,
+      "played": 17,
+      "wins": 10,
+      "draws": 3,
+      "losses": 4,
+      "goalsFor": 36,
+      "goalsAgainst": 11,
+      "goalDiff": 25,
+      "points": 33,
+      "winRate": 58.8
     }
   },
   {
@@ -195,15 +195,15 @@
     "coach": null,
     "record": {
       "position": 9,
-      "played": 16,
+      "played": 17,
       "wins": 7,
       "draws": 4,
-      "losses": 5,
-      "goalsFor": 25,
-      "goalsAgainst": 21,
-      "goalDiff": 4,
+      "losses": 6,
+      "goalsFor": 26,
+      "goalsAgainst": 23,
+      "goalDiff": 3,
       "points": 25,
-      "winRate": 43.8
+      "winRate": 41.2
     }
   },
   {

@@ -1659,9 +1659,9 @@
     "age": 22,
     "nationality": "Spain",
     "isJapanese": false,
-    "goals": 1,
-    "assists": 0,
-    "appearances": 17
+    "goals": null,
+    "assists": null,
+    "appearances": null
   },
   {
     "id": 1795,
@@ -2166,9 +2166,9 @@
     "age": 24,
     "nationality": "Croatia",
     "isJapanese": false,
-    "goals": 1,
-    "assists": 5,
-    "appearances": 17
+    "goals": null,
+    "assists": null,
+    "appearances": null
   },
   {
     "id": 187202,
@@ -2348,8 +2348,8 @@
     "age": 26,
     "nationality": "Norway",
     "isJapanese": false,
-    "goals": 15,
-    "assists": 0,
+    "goals": 16,
+    "assists": 1,
     "appearances": 17
   },
   {
@@ -2374,9 +2374,9 @@
     "age": 24,
     "nationality": "Belgium",
     "isJapanese": false,
-    "goals": null,
-    "assists": null,
-    "appearances": null
+    "goals": 2,
+    "assists": 3,
+    "appearances": 13
   },
   {
     "id": 274216,
@@ -3037,9 +3037,9 @@
     "age": 31,
     "nationality": "England",
     "isJapanese": false,
-    "goals": null,
-    "assists": null,
-    "appearances": null
+    "goals": 2,
+    "assists": 4,
+    "appearances": 17
   },
   {
     "id": 8076,
