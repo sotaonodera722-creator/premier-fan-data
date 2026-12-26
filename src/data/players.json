@@ -1881,8 +1881,8 @@
     "nationality": "Hungary",
     "isJapanese": false,
     "goals": 3,
-    "assists": 1,
-    "appearances": 14
+    "assists": 2,
+    "appearances": 15
   },
   {
     "id": 19334,
@@ -1895,7 +1895,7 @@
     "isJapanese": false,
     "goals": 3,
     "assists": 6,
-    "appearances": 16
+    "appearances": 17
   },
   {
     "id": 45681,
@@ -1906,9 +1906,9 @@
     "age": 28,
     "nationality": "Argentina",
     "isJapanese": false,
-    "goals": null,
-    "assists": null,
-    "appearances": null
+    "goals": 2,
+    "assists": 0,
+    "appearances": 16
   },
   {
     "id": 81793,
@@ -1973,7 +1973,7 @@
     "isJapanese": false,
     "goals": 7,
     "assists": 0,
-    "appearances": 15
+    "appearances": 16
   },
   {
     "id": 7459,
@@ -2051,7 +2051,7 @@
     "isJapanese": false,
     "goals": 3,
     "assists": 1,
-    "appearances": 15
+    "appearances": 16
   },
   {
     "id": 273453,
@@ -2155,7 +2155,7 @@
     "isJapanese": false,
     "goals": 1,
     "assists": 1,
-    "appearances": 16
+    "appearances": 17
   },
   {
     "id": 122266,
@@ -2168,7 +2168,7 @@
     "isJapanese": false,
     "goals": 1,
     "assists": 5,
-    "appearances": 16
+    "appearances": 17
   },
   {
     "id": 187202,
@@ -2272,7 +2272,7 @@
     "isJapanese": false,
     "goals": 3,
     "assists": 1,
-    "appearances": 15
+    "appearances": 16
   },
   {
     "id": 107330,
@@ -2298,7 +2298,7 @@
     "isJapanese": false,
     "goals": 5,
     "assists": 2,
-    "appearances": 15
+    "appearances": 16
   },
   {
     "id": 221819,
@@ -2337,7 +2337,7 @@
     "isJapanese": false,
     "goals": 2,
     "assists": 3,
-    "appearances": 11
+    "appearances": 12
   },
   {
     "id": 38101,
@@ -2350,7 +2350,7 @@
     "isJapanese": false,
     "goals": 15,
     "assists": 0,
-    "appearances": 16
+    "appearances": 17
   },
   {
     "id": 94091,
@@ -2935,7 +2935,7 @@
     "isJapanese": false,
     "goals": 2,
     "assists": 1,
-    "appearances": 15
+    "appearances": 16
   },
   {
     "id": 10653,
@@ -3052,7 +3052,7 @@
     "isJapanese": false,
     "goals": 8,
     "assists": 3,
-    "appearances": 16
+    "appearances": 17
   },
   {
     "id": 166376,
@@ -3065,7 +3065,7 @@
     "isJapanese": false,
     "goals": 2,
     "assists": 1,
-    "appearances": 11
+    "appearances": 12
   },
   {
     "id": 169324,
@@ -3091,7 +3091,7 @@
     "isJapanese": false,
     "goals": 3,
     "assists": 0,
-    "appearances": 10
+    "appearances": 11
   },
   {
     "id": 249312,
@@ -3440,7 +3440,7 @@
     "age": 23,
     "nationality": "Ecuador",
     "isJapanese": false,
-    "goals": 1,
+    "goals": 2,
     "assists": 1,
     "appearances": 17
   },
@@ -3687,7 +3687,7 @@
     "age": 30,
     "nationality": "England",
     "isJapanese": false,
-    "goals": 4,
+    "goals": 5,
     "assists": 0,
     "appearances": 14
   },
@@ -3962,7 +3962,7 @@
     "isJapanese": false,
     "goals": 1,
     "assists": 0,
-    "appearances": 16
+    "appearances": 17
   },
   {
     "id": 82148,
@@ -4014,7 +4014,7 @@
     "isJapanese": false,
     "goals": 1,
     "assists": 0,
-    "appearances": 13
+    "appearances": 14
   },
   {
     "id": 270733,
@@ -4287,7 +4287,7 @@
     "isJapanese": false,
     "goals": 4,
     "assists": 3,
-    "appearances": 15
+    "appearances": 16
   },
   {
     "id": 5315,
@@ -5846,7 +5846,7 @@
     "nationality": "Belgium",
     "isJapanese": false,
     "goals": 2,
-    "assists": 5,
+    "assists": 6,
     "appearances": 17
   },
   {
@@ -5858,7 +5858,7 @@
     "age": 23,
     "nationality": "Sweden",
     "isJapanese": false,
-    "goals": 3,
+    "goals": 4,
     "assists": 1,
     "appearances": 16
   },
@@ -5884,7 +5884,7 @@
     "age": 21,
     "nationality": "England",
     "isJapanese": false,
-    "goals": 3,
+    "goals": 5,
     "assists": 0,
     "appearances": 12
   },
@@ -6027,7 +6027,7 @@
     "age": 19,
     "nationality": "Greece",
     "isJapanese": false,
-    "goals": 4,
+    "goals": 5,
     "assists": 2,
     "appearances": 17
   },
@@ -6651,9 +6651,9 @@
     "age": 23,
     "nationality": "England",
     "isJapanese": false,
-    "goals": 1,
-    "assists": 1,
-    "appearances": 13
+    "goals": null,
+    "assists": null,
+    "appearances": null
   },
   {
     "id": 192316,
