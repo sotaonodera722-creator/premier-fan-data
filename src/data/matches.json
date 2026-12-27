@@ -3,7 +3,7 @@
     "competition": "Premier League",
     "season": "2026/27",
     "currentMatchday": 17,
-    "lastUpdated": "2026-12-27T15:09:35.871Z",
+    "lastUpdated": "2026-12-27T20:27:51.956Z",
     "source": "football-data.org"
   },
   "matches": [
@@ -1848,34 +1848,34 @@
       "id": 560706,
       "matchday": 17,
       "utcDate": "2026-12-27T14:00:00Z",
-      "status": "IN_PLAY",
-      "played": false,
+      "status": "FINISHED",
+      "played": true,
       "homeTeamId": 1076,
       "awayTeamId": 61,
-      "homeGoals": 0,
-      "awayGoals": 1
+      "homeGoals": 1,
+      "awayGoals": 3
     },
     {
       "id": 560703,
       "matchday": 17,
       "utcDate": "2026-12-27T16:30:00Z",
-      "status": "TIMED",
-      "played": false,
+      "status": "FINISHED",
+      "played": true,
       "homeTeamId": 66,
       "awayTeamId": 351,
-      "homeGoals": null,
-      "awayGoals": null
+      "homeGoals": 2,
+      "awayGoals": 0
     },
     {
       "id": 560704,
       "matchday": 17,
       "utcDate": "2026-12-27T19:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "played": false,
       "homeTeamId": 354,
       "awayTeamId": 57,
-      "homeGoals": null,
-      "awayGoals": null
+      "homeGoals": 0,
+      "awayGoals": 0
     },
     {
       "id": 560716,

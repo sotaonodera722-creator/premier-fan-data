@@ -11,15 +11,15 @@
     "coach": null,
     "record": {
       "position": 1,
-      "played": 16,
+      "played": 17,
       "wins": 11,
-      "draws": 4,
+      "draws": 5,
       "losses": 1,
       "goalsFor": 28,
       "goalsAgainst": 14,
       "goalDiff": 14,
-      "points": 37,
-      "winRate": 68.8
+      "points": 38,
+      "winRate": 64.7
     }
   },
   {
@@ -176,9 +176,9 @@
       "wins": 8,
       "draws": 2,
       "losses": 7,
-      "goalsFor": 31,
-      "goalsAgainst": 29,
-      "goalDiff": 2,
+      "goalsFor": 33,
+      "goalsAgainst": 30,
+      "goalDiff": 3,
       "points": 26,
       "winRate": 47.1
     }
@@ -287,15 +287,15 @@
     "coach": null,
     "record": {
       "position": 13,
-      "played": 16,
+      "played": 17,
       "wins": 4,
       "draws": 6,
-      "losses": 6,
+      "losses": 7,
       "goalsFor": 17,
-      "goalsAgainst": 21,
-      "goalDiff": -4,
+      "goalsAgainst": 23,
+      "goalDiff": -6,
       "points": 18,
-      "winRate": 25
+      "winRate": 23.5
     }
   },
   {
@@ -360,11 +360,34 @@
       "wins": 5,
       "draws": 1,
       "losses": 11,
-      "goalsFor": 17,
-      "goalsAgainst": 35,
-      "goalDiff": -18,
+      "goalsFor": 18,
+      "goalsAgainst": 37,
+      "goalDiff": -19,
       "points": 16,
       "winRate": 29.4
+    }
+  },
+  {
+    "id": 66,
+    "name": "Manchester United FC",
+    "shortName": "Man United",
+    "tla": "MUN",
+    "crest": "https://crests.football-data.org/66.png",
+    "clubColors": "Red / White",
+    "venue": "Old Trafford",
+    "founded": 1878,
+    "coach": null,
+    "record": {
+      "position": 17,
+      "played": 17,
+      "wins": 3,
+      "draws": 5,
+      "losses": 9,
+      "goalsFor": 23,
+      "goalsAgainst": 35,
+      "goalDiff": -12,
+      "points": 14,
+      "winRate": 17.6
     }
   },
   {
@@ -378,7 +401,7 @@
     "founded": 1879,
     "coach": null,
     "record": {
-      "position": 17,
+      "position": 18,
       "played": 17,
       "wins": 2,
       "draws": 7,
@@ -388,29 +411,6 @@
       "goalDiff": -12,
       "points": 13,
       "winRate": 11.8
-    }
-  },
-  {
-    "id": 349,
-    "name": "Ipswich Town FC",
-    "shortName": "Ipswich Town",
-    "tla": "IPS",
-    "crest": "https://crests.football-data.org/349.png",
-    "clubColors": "Blue / White",
-    "venue": "Portman Road Stadium",
-    "founded": 1887,
-    "coach": null,
-    "record": {
-      "position": 18,
-      "played": 17,
-      "wins": 3,
-      "draws": 4,
-      "losses": 10,
-      "goalsFor": 18,
-      "goalsAgainst": 35,
-      "goalDiff": -17,
-      "points": 13,
-      "winRate": 17.6
     }
   },
   {
@@ -425,38 +425,38 @@
     "coach": null,
     "record": {
       "position": 19,
-      "played": 16,
+      "played": 17,
       "wins": 3,
-      "draws": 3,
+      "draws": 4,
       "losses": 10,
       "goalsFor": 22,
       "goalsAgainst": 38,
       "goalDiff": -16,
-      "points": 12,
-      "winRate": 18.8
+      "points": 13,
+      "winRate": 17.6
     }
   },
   {
-    "id": 66,
-    "name": "Manchester United FC",
-    "shortName": "Man United",
-    "tla": "MUN",
-    "crest": "https://crests.football-data.org/66.png",
-    "clubColors": "Red / White",
-    "venue": "Old Trafford",
-    "founded": 1878,
+    "id": 349,
+    "name": "Ipswich Town FC",
+    "shortName": "Ipswich Town",
+    "tla": "IPS",
+    "crest": "https://crests.football-data.org/349.png",
+    "clubColors": "Blue / White",
+    "venue": "Portman Road Stadium",
+    "founded": 1887,
     "coach": null,
     "record": {
       "position": 20,
-      "played": 16,
-      "wins": 2,
-      "draws": 5,
-      "losses": 9,
-      "goalsFor": 21,
+      "played": 17,
+      "wins": 3,
+      "draws": 4,
+      "losses": 10,
+      "goalsFor": 18,
       "goalsAgainst": 35,
-      "goalDiff": -14,
-      "points": 11,
-      "winRate": 12.5
+      "goalDiff": -17,
+      "points": 13,
+      "winRate": 17.6
     }
   }
 ]
