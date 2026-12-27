@@ -161,6 +161,29 @@
     }
   },
   {
+    "id": 61,
+    "name": "Chelsea FC",
+    "shortName": "Chelsea",
+    "tla": "CHE",
+    "crest": "https://crests.football-data.org/61.png",
+    "clubColors": "Royal Blue / White",
+    "venue": "Stamford Bridge",
+    "founded": 1905,
+    "coach": null,
+    "record": {
+      "position": 8,
+      "played": 17,
+      "wins": 8,
+      "draws": 2,
+      "losses": 7,
+      "goalsFor": 31,
+      "goalsAgainst": 29,
+      "goalDiff": 2,
+      "points": 26,
+      "winRate": 47.1
+    }
+  },
+  {
     "id": 322,
     "name": "Hull City AFC",
     "shortName": "Hull City",
@@ -171,7 +194,7 @@
     "founded": 1904,
     "coach": null,
     "record": {
-      "position": 8,
+      "position": 9,
       "played": 17,
       "wins": 6,
       "draws": 7,
@@ -194,7 +217,7 @@
     "founded": 1881,
     "coach": null,
     "record": {
-      "position": 9,
+      "position": 10,
       "played": 17,
       "wins": 7,
       "draws": 4,
@@ -204,29 +227,6 @@
       "goalDiff": 3,
       "points": 25,
       "winRate": 41.2
-    }
-  },
-  {
-    "id": 61,
-    "name": "Chelsea FC",
-    "shortName": "Chelsea",
-    "tla": "CHE",
-    "crest": "https://crests.football-data.org/61.png",
-    "clubColors": "Royal Blue / White",
-    "venue": "Stamford Bridge",
-    "founded": 1905,
-    "coach": null,
-    "record": {
-      "position": 10,
-      "played": 16,
-      "wins": 7,
-      "draws": 2,
-      "losses": 7,
-      "goalsFor": 30,
-      "goalsAgainst": 29,
-      "goalDiff": 1,
-      "points": 23,
-      "winRate": 43.8
     }
   },
   {
@@ -356,15 +356,15 @@
     "coach": null,
     "record": {
       "position": 16,
-      "played": 16,
+      "played": 17,
       "wins": 5,
       "draws": 1,
-      "losses": 10,
+      "losses": 11,
       "goalsFor": 17,
-      "goalsAgainst": 34,
-      "goalDiff": -17,
+      "goalsAgainst": 35,
+      "goalDiff": -18,
       "points": 16,
-      "winRate": 31.3
+      "winRate": 29.4
     }
   },
   {
