@@ -34,15 +34,15 @@
     "coach": null,
     "record": {
       "position": 2,
-      "played": 17,
+      "played": 18,
       "wins": 10,
-      "draws": 4,
+      "draws": 5,
       "losses": 3,
       "goalsFor": 34,
       "goalsAgainst": 22,
       "goalDiff": 12,
-      "points": 34,
-      "winRate": 58.8
+      "points": 35,
+      "winRate": 55.6
     }
   },
   {
@@ -57,15 +57,38 @@
     "coach": null,
     "record": {
       "position": 3,
-      "played": 17,
+      "played": 18,
       "wins": 10,
-      "draws": 3,
+      "draws": 4,
       "losses": 4,
-      "goalsFor": 36,
-      "goalsAgainst": 11,
+      "goalsFor": 37,
+      "goalsAgainst": 12,
       "goalDiff": 25,
-      "points": 33,
-      "winRate": 58.8
+      "points": 34,
+      "winRate": 55.6
+    }
+  },
+  {
+    "id": 341,
+    "name": "Leeds United FC",
+    "shortName": "Leeds United",
+    "tla": "LEE",
+    "crest": "https://crests.football-data.org/341.png",
+    "clubColors": "White / Blue",
+    "venue": "Elland Road",
+    "founded": 1904,
+    "coach": null,
+    "record": {
+      "position": 4,
+      "played": 18,
+      "wins": 8,
+      "draws": 6,
+      "losses": 4,
+      "goalsFor": 27,
+      "goalsAgainst": 14,
+      "goalDiff": 13,
+      "points": 30,
+      "winRate": 44.4
     }
   },
   {
@@ -79,7 +102,7 @@
     "founded": 1892,
     "coach": null,
     "record": {
-      "position": 4,
+      "position": 5,
       "played": 17,
       "wins": 8,
       "draws": 6,
@@ -102,7 +125,7 @@
     "founded": 1872,
     "coach": null,
     "record": {
-      "position": 5,
+      "position": 6,
       "played": 17,
       "wins": 7,
       "draws": 7,
@@ -111,29 +134,6 @@
       "goalsAgainst": 23,
       "goalDiff": 8,
       "points": 28,
-      "winRate": 41.2
-    }
-  },
-  {
-    "id": 341,
-    "name": "Leeds United FC",
-    "shortName": "Leeds United",
-    "tla": "LEE",
-    "crest": "https://crests.football-data.org/341.png",
-    "clubColors": "White / Blue",
-    "venue": "Elland Road",
-    "founded": 1904,
-    "coach": null,
-    "record": {
-      "position": 6,
-      "played": 17,
-      "wins": 7,
-      "draws": 6,
-      "losses": 4,
-      "goalsFor": 22,
-      "goalsAgainst": 14,
-      "goalDiff": 8,
-      "points": 27,
       "winRate": 41.2
     }
   },
@@ -184,29 +184,6 @@
     }
   },
   {
-    "id": 322,
-    "name": "Hull City AFC",
-    "shortName": "Hull City",
-    "tla": "HUL",
-    "crest": "https://crests.football-data.org/322.png",
-    "clubColors": "Orange / Black",
-    "venue": "Kingston Communications Stadium",
-    "founded": 1904,
-    "coach": null,
-    "record": {
-      "position": 9,
-      "played": 17,
-      "wins": 6,
-      "draws": 7,
-      "losses": 4,
-      "goalsFor": 23,
-      "goalsAgainst": 17,
-      "goalDiff": 6,
-      "points": 25,
-      "winRate": 35.3
-    }
-  },
-  {
     "id": 67,
     "name": "Newcastle United FC",
     "shortName": "Newcastle",
@@ -217,7 +194,7 @@
     "founded": 1881,
     "coach": null,
     "record": {
-      "position": 10,
+      "position": 9,
       "played": 17,
       "wins": 7,
       "draws": 4,
@@ -227,6 +204,29 @@
       "goalDiff": 3,
       "points": 25,
       "winRate": 41.2
+    }
+  },
+  {
+    "id": 322,
+    "name": "Hull City AFC",
+    "shortName": "Hull City",
+    "tla": "HUL",
+    "crest": "https://crests.football-data.org/322.png",
+    "clubColors": "Orange / Black",
+    "venue": "Kingston Communications Stadium",
+    "founded": 1904,
+    "coach": null,
+    "record": {
+      "position": 10,
+      "played": 18,
+      "wins": 6,
+      "draws": 7,
+      "losses": 5,
+      "goalsFor": 23,
+      "goalsAgainst": 22,
+      "goalDiff": 1,
+      "points": 25,
+      "winRate": 33.3
     }
   },
   {
@@ -241,15 +241,15 @@
     "coach": "Roberto De Zerbi",
     "record": {
       "position": 11,
-      "played": 17,
+      "played": 18,
       "wins": 6,
-      "draws": 5,
+      "draws": 6,
       "losses": 6,
-      "goalsFor": 18,
-      "goalsAgainst": 17,
+      "goalsFor": 19,
+      "goalsAgainst": 18,
       "goalDiff": 1,
-      "points": 23,
-      "winRate": 35.3
+      "points": 24,
+      "winRate": 33.3
     }
   },
   {
@@ -276,29 +276,6 @@
     }
   },
   {
-    "id": 351,
-    "name": "Nottingham Forest FC",
-    "shortName": "Nottingham",
-    "tla": "NOT",
-    "crest": "https://crests.football-data.org/351.png",
-    "clubColors": "Red / White",
-    "venue": "The City Ground",
-    "founded": 1865,
-    "coach": null,
-    "record": {
-      "position": 13,
-      "played": 17,
-      "wins": 4,
-      "draws": 6,
-      "losses": 7,
-      "goalsFor": 17,
-      "goalsAgainst": 23,
-      "goalDiff": -6,
-      "points": 18,
-      "winRate": 23.5
-    }
-  },
-  {
     "id": 62,
     "name": "Everton FC",
     "shortName": "Everton",
@@ -309,14 +286,37 @@
     "founded": 1878,
     "coach": null,
     "record": {
+      "position": 13,
+      "played": 18,
+      "wins": 4,
+      "draws": 7,
+      "losses": 7,
+      "goalsFor": 18,
+      "goalsAgainst": 25,
+      "goalDiff": -7,
+      "points": 19,
+      "winRate": 22.2
+    }
+  },
+  {
+    "id": 351,
+    "name": "Nottingham Forest FC",
+    "shortName": "Nottingham",
+    "tla": "NOT",
+    "crest": "https://crests.football-data.org/351.png",
+    "clubColors": "Red / White",
+    "venue": "The City Ground",
+    "founded": 1865,
+    "coach": null,
+    "record": {
       "position": 14,
       "played": 17,
       "wins": 4,
       "draws": 6,
       "losses": 7,
-      "goalsFor": 18,
-      "goalsAgainst": 25,
-      "goalDiff": -7,
+      "goalsFor": 17,
+      "goalsAgainst": 23,
+      "goalDiff": -6,
       "points": 18,
       "winRate": 23.5
     }
