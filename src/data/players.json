@@ -983,7 +983,7 @@
     "age": 25,
     "nationality": "Brazil",
     "isJapanese": false,
-    "goals": 8,
+    "goals": 9,
     "assists": 3,
     "appearances": 9
   },
@@ -1894,7 +1894,7 @@
     "nationality": "Hungary",
     "isJapanese": false,
     "goals": 3,
-    "assists": 3,
+    "assists": 4,
     "appearances": 16
   },
   {
@@ -1906,8 +1906,8 @@
     "age": 23,
     "nationality": "Germany",
     "isJapanese": false,
-    "goals": 3,
-    "assists": 7,
+    "goals": 4,
+    "assists": 8,
     "appearances": 18
   },
   {

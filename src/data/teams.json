@@ -81,14 +81,14 @@
     "record": {
       "position": 4,
       "played": 18,
-      "wins": 8,
-      "draws": 7,
+      "wins": 9,
+      "draws": 6,
       "losses": 3,
-      "goalsFor": 26,
+      "goalsFor": 29,
       "goalsAgainst": 19,
-      "goalDiff": 7,
-      "points": 31,
-      "winRate": 44.4
+      "goalDiff": 10,
+      "points": 33,
+      "winRate": 50
     }
   },
   {
@@ -138,29 +138,6 @@
     }
   },
   {
-    "id": 58,
-    "name": "Aston Villa FC",
-    "shortName": "Aston Villa",
-    "tla": "AVL",
-    "crest": "https://crests.football-data.org/58.png",
-    "clubColors": "Claret / Sky Blue",
-    "venue": "Villa Park",
-    "founded": 1872,
-    "coach": null,
-    "record": {
-      "position": 7,
-      "played": 18,
-      "wins": 7,
-      "draws": 8,
-      "losses": 3,
-      "goalsFor": 33,
-      "goalsAgainst": 25,
-      "goalDiff": 8,
-      "points": 29,
-      "winRate": 38.9
-    }
-  },
-  {
     "id": 61,
     "name": "Chelsea FC",
     "shortName": "Chelsea",
@@ -171,16 +148,39 @@
     "founded": 1905,
     "coach": null,
     "record": {
-      "position": 8,
+      "position": 7,
       "played": 18,
       "wins": 9,
       "draws": 2,
       "losses": 7,
-      "goalsFor": 35,
+      "goalsFor": 37,
       "goalsAgainst": 30,
-      "goalDiff": 5,
+      "goalDiff": 7,
       "points": 29,
       "winRate": 50
+    }
+  },
+  {
+    "id": 58,
+    "name": "Aston Villa FC",
+    "shortName": "Aston Villa",
+    "tla": "AVL",
+    "crest": "https://crests.football-data.org/58.png",
+    "clubColors": "Claret / Sky Blue",
+    "venue": "Villa Park",
+    "founded": 1872,
+    "coach": null,
+    "record": {
+      "position": 8,
+      "played": 18,
+      "wins": 7,
+      "draws": 7,
+      "losses": 4,
+      "goalsFor": 33,
+      "goalsAgainst": 28,
+      "goalDiff": 5,
+      "points": 28,
+      "winRate": 38.9
     }
   },
   {
@@ -453,8 +453,8 @@
       "draws": 4,
       "losses": 11,
       "goalsFor": 18,
-      "goalsAgainst": 37,
-      "goalDiff": -19,
+      "goalsAgainst": 39,
+      "goalDiff": -21,
       "points": 13,
       "winRate": 16.7
     }
