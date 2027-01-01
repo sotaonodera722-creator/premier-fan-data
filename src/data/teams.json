@@ -69,29 +69,6 @@
     }
   },
   {
-    "id": 64,
-    "name": "Liverpool FC",
-    "shortName": "Liverpool",
-    "tla": "LIV",
-    "crest": "https://crests.football-data.org/64.png",
-    "clubColors": "Red / White",
-    "venue": "Anfield",
-    "founded": 1892,
-    "coach": null,
-    "record": {
-      "position": 4,
-      "played": 18,
-      "wins": 9,
-      "draws": 6,
-      "losses": 3,
-      "goalsFor": 29,
-      "goalsAgainst": 19,
-      "goalDiff": 10,
-      "points": 33,
-      "winRate": 50
-    }
-  },
-  {
     "id": 341,
     "name": "Leeds United FC",
     "shortName": "Leeds United",
@@ -102,16 +79,39 @@
     "founded": 1904,
     "coach": null,
     "record": {
-      "position": 5,
-      "played": 18,
-      "wins": 8,
+      "position": 4,
+      "played": 19,
+      "wins": 9,
       "draws": 6,
       "losses": 4,
-      "goalsFor": 27,
-      "goalsAgainst": 14,
-      "goalDiff": 13,
-      "points": 30,
-      "winRate": 44.4
+      "goalsFor": 30,
+      "goalsAgainst": 15,
+      "goalDiff": 15,
+      "points": 33,
+      "winRate": 47.4
+    }
+  },
+  {
+    "id": 64,
+    "name": "Liverpool FC",
+    "shortName": "Liverpool",
+    "tla": "LIV",
+    "crest": "https://crests.football-data.org/64.png",
+    "clubColors": "Red / White",
+    "venue": "Anfield",
+    "founded": 1892,
+    "coach": null,
+    "record": {
+      "position": 5,
+      "played": 18,
+      "wins": 9,
+      "draws": 6,
+      "losses": 3,
+      "goalsFor": 29,
+      "goalsAgainst": 19,
+      "goalDiff": 10,
+      "points": 33,
+      "winRate": 50
     }
   },
   {
@@ -310,15 +310,15 @@
     "coach": null,
     "record": {
       "position": 14,
-      "played": 18,
+      "played": 19,
       "wins": 4,
       "draws": 7,
-      "losses": 7,
-      "goalsFor": 18,
-      "goalsAgainst": 25,
-      "goalDiff": -7,
+      "losses": 8,
+      "goalsFor": 19,
+      "goalsAgainst": 28,
+      "goalDiff": -9,
       "points": 19,
-      "winRate": 22.2
+      "winRate": 21.1
     }
   },
   {
